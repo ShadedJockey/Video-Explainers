@@ -1,20 +1,0 @@
-32 lines: 14 to narrate, 18 with a take already (draft 8 or 9)
-
-********
-Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
-********
- 
-/bin/sh: 1: sox: not found
-SoX could not be found!
-
-    If you do not have SoX, proceed here:
-     - - - http://sox.sourceforge.net/ - - -
-
-    If you do (or think that you should) have SoX, double-check your
-    path variables.
-    
-Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1386.89it/s]
-  1.1  takes 4  wer 0.00  pitch 6.39  pace 3.14  end +0.60  (draft 8)
-  1.2  takes 4  wer 0.00  pitch 3.63  pace 3.12  end -4.00  (draft 8)
-  1.3  takes 4  wer 0.00  pitch 7.41  pace 2.69  end -1.10  (draft 8)
-Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.

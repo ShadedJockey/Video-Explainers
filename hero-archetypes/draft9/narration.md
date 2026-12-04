@@ -59,7 +59,7 @@ Draft 8, revised after the author's notes. Popper's and Deutsch's ideas are kept
 - **Zelda.** No longer “a new Link to the same old task”: “a new Link is born in each age: a different person, with the qualities of the Hero of Time. The details change; the values needed to solve his world’s problems do not.”
 - **Convergent Evolution.** In capitals on screen. The term is no longer the last word of its sentence (draft 8's “Biology offers a clue: convergent evolution” rose at the end like a question). It now leads straight into the octopus and the human, and the voice check rejects takes whose last words rise.
 - **Smooth chapter changes.** Each chapter ends on a line the next one picks up. “…belong to those stories, not to ours” leads to “From those stories, we keep…”. “…what remains is the ability to solve problems” leads to “Two thinkers wrote about that ability…”. “That is the hero’s reach” leads to “Stories hand that reach on…”. The chapter cards are also a little slower than draft 8's.
-- **Length.** 33 sentences, about 470 words (draft 8: 32 sentences, about 430 words). Sixteen lines keep their draft 8 wording and their draft 8 takes.
+- **Length.** 32 sentences, about 475 words (draft 8: about 430 words); the narrated film runs 3:25. Eighteen lines keep their draft 8 wording and their draft 8 takes; fourteen are narrated afresh.
 
 ## References (book sources for each idea)
 

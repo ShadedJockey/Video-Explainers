@@ -1,0 +1,223 @@
+1
+00:00:02,950 --> 00:00:05,040
+For as long as people have told stories,
+
+2
+00:00:05,370 --> 00:00:07,300
+they have told stories of heroes.
+
+3
+00:00:07,904 --> 00:00:11,124
+Gilgamesh was pressed into clay four thousand years ago,
+
+4
+00:00:11,124 --> 00:00:13,454
+and Achilles fought beneath the walls of Troy.
+
+5
+00:00:14,043 --> 00:00:16,103
+Today, heroes cross galaxies,
+
+6
+00:00:16,103 --> 00:00:19,413
+and wait inside video games for us to become them.
+
+7
+00:00:19,747 --> 00:00:23,257
+In 1949, in The Hero with a Thousand Faces,
+
+8
+00:00:23,667 --> 00:00:28,497
+the mythologist Joseph Campbell traced one pattern recurring beneath them all.
+
+9
+00:00:29,042 --> 00:00:34,222
+In The Legend of Zelda, a new Link is born in each age: a different person,
+
+10
+00:00:34,222 --> 00:00:36,492
+with the qualities of the Hero of Time.
+
+11
+00:00:36,838 --> 00:00:41,508
+The details change; the values needed to solve his world’s problems do not.
+
+12
+00:00:42,262 --> 00:00:45,112
+Campbell mapped the hero’s journey in seventeen stages,
+
+13
+00:00:45,342 --> 00:00:47,192
+but his map was drawn from myth.
+
+14
+00:00:47,679 --> 00:00:51,789
+Its goddesses and magic belong to those stories, not to ours.
+
+15
+00:00:56,165 --> 00:00:59,555
+From those stories, we keep not how a monster fell,
+
+16
+00:00:59,745 --> 00:01:01,955
+but what the hero brings to any problem.
+
+17
+00:01:02,311 --> 00:01:05,781
+Heroes notice problems that others have learned to live with.
+
+18
+00:01:06,065 --> 00:01:09,115
+They face their fear, and correct their own mistakes.
+
+19
+00:01:09,705 --> 00:01:10,785
+And they act for others,
+
+20
+00:01:10,785 --> 00:01:14,075
+because some problems spoil the wells we all drink from.
+
+21
+00:01:14,980 --> 00:01:17,930
+Why would cultures that never met invent the same figure?
+
+22
+00:01:18,374 --> 00:01:21,444
+Biology calls such echoes Convergent Evolution:
+
+23
+00:01:21,874 --> 00:01:25,584
+the octopus and the human evolved camera-like eyes separately.
+
+24
+00:01:26,443 --> 00:01:29,413
+Stories converge the same way: everywhere,
+
+25
+00:01:29,563 --> 00:01:31,963
+the hero faces a problem that plagues their people,
+
+26
+00:01:31,963 --> 00:01:34,673
+where others have failed or turned away.
+
+27
+00:01:35,005 --> 00:01:38,365
+They succeed through something the others lacked: a moral value,
+
+28
+00:01:38,365 --> 00:01:39,825
+or a place in the problem,
+
+29
+00:01:39,825 --> 00:01:41,575
+that suits them to solve it.
+
+30
+00:01:41,843 --> 00:01:46,333
+Take away the magic, and what remains is the ability to solve problems.
+
+31
+00:01:50,744 --> 00:01:52,974
+Two thinkers wrote about that ability,
+
+32
+00:01:53,284 --> 00:01:56,354
+though never about heroes; the connection is mine.
+
+33
+00:01:57,101 --> 00:01:59,031
+For the philosopher Karl Popper,
+
+34
+00:01:59,421 --> 00:02:03,231
+knowledge grows in steps: a problem, a tentative theory,
+
+35
+00:02:03,441 --> 00:02:05,851
+the elimination of errors, and a new problem.
+
+36
+00:02:06,552 --> 00:02:09,902
+For the physicist David Deutsch, problems are soluble:
+
+37
+00:02:10,512 --> 00:02:11,822
+knowledge can be created,
+
+38
+00:02:11,992 --> 00:02:14,122
+and every evil comes from a lack of it.
+
+39
+00:02:14,473 --> 00:02:18,583
+Beside the old stories, their ideas suggest what a hero is:
+
+40
+00:02:18,773 --> 00:02:21,253
+someone who creates knowledge and corrects errors,
+
+41
+00:02:21,253 --> 00:02:23,943
+in themselves and better than their culture.
+
+42
+00:02:24,401 --> 00:02:27,651
+That makes them a revolutionary force at the level of culture.
+
+43
+00:02:28,486 --> 00:02:32,086
+No one is born with this ability; people learn and create it,
+
+44
+00:02:32,086 --> 00:02:33,736
+across cultures and centuries.
+
+45
+00:02:34,259 --> 00:02:36,629
+It is never guaranteed, never permanent,
+
+46
+00:02:36,739 --> 00:02:39,029
+and must be constantly maintained and improved.
+
+47
+00:02:39,865 --> 00:02:42,455
+A monster, a famine, a disease:
+
+48
+00:02:42,985 --> 00:02:45,295
+each is a problem waiting to be understood.
+
+49
+00:02:45,700 --> 00:02:47,110
+That is the hero’s reach.
+
+50
+00:02:51,530 --> 00:02:54,920
+Stories hand that reach on, so we keep redrawing them.
+
+51
+00:02:55,214 --> 00:03:01,044
+Gilgamesh begins his epic as a tyrant; Achilles nurses his pride while his friends fall.
+
+52
+00:03:01,357 --> 00:03:05,347
+Telling better stories about heroes is a form of error-correction too.
+
+53
+00:03:05,963 --> 00:03:08,053
+Campbell counted a thousand faces.
+
+54
+00:03:08,927 --> 00:03:12,337
+But if a hero is anyone who learns to correct their own errors,
+
+55
+00:03:12,627 --> 00:03:15,977
+and to treat every problem as soluble, the count never ends.
+
+56
+00:03:16,370 --> 00:03:18,320
+The hero has infinite faces.
