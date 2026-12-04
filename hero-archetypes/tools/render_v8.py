@@ -8,9 +8,9 @@ Design: draft8/DESIGN.md · plan: draft8/PLAN.md · stage: draft8/scenes.yaml ·
 Times can point at a spoken word: s1.3~galaxies (from draft8/build/words.json, made by tools/v8_align.py).
 Layout (1080×1920): header tags y 230 · narration strips y 300–740 · stage y 780–1430 · x 60–940 (TikTok-safe).
 
-New in draft 8: every hero picture in the foreground is new and appears once, and the hero pictures are staged in ten
+New in draft 8: every hero picture in the foreground is new and appears once, and the hero pictures are staged in thirteen
 different ways (tools/v8_layouts.py: spotlight, split, slats, timeline, pinboard, aperture, mappins, triptych, salon,
-redraw). Chapter changes are shorter (timings in config.yaml → cards) to fit the three-minute film.
+redraw, lineup, reveal, fullbleed). Chapter changes are shorter (timings in config.yaml → cards) to fit the three-minute film.
 """
 import difflib
 import json
@@ -1211,7 +1211,7 @@ class Renderer(Layouts):
             return T(it["at_text"])
         if it["kind"] == "list" and it.get("title_at"):
             return min([T(it["title_at"])] + ts)
-        if it["kind"] in ("cards", "list", "spotlight", "split", "slats", "pinboard", "aperture", "triptych", "salon", "redraw") and ts:
+        if it["kind"] in ("cards", "list", "spotlight", "split", "slats", "pinboard", "aperture", "triptych", "salon", "redraw", "lineup", "reveal", "fullbleed") and ts:
             return min(ts) - (0.35 if it["kind"] == "list" else 0.0)
         if it["kind"] == "cards" and it.get("correction"):
             c = it["correction"]

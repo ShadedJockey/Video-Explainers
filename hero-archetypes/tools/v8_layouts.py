@@ -11,10 +11,13 @@ Every foreground hero picture in draft 8 is new and appears once, and the layout
   triptych   three tall panels that open like shutters, one after another
   salon      a gallery wall of frames of different sizes, hung one by one
   redraw     one hero redrawn across the centuries: each version slides in over the last, which steps back
+  lineup     full-length figures emerging from the dark side by side on a crimson baseline; the row recentres as each joins
+  reveal     the camera starts close on a face that fills the stage, then pulls back to the whole portrait beside its label
+  fullbleed  one photograph over the whole frame, the collage gone; the narration sits on it and a stamp lands on its word
 """
 import math
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
 
 def clamp(x, a=0.0, b=1.0):
@@ -307,6 +310,8 @@ class Layouts:
             nxt = items[cur + 1]["t"] if cur + 1 < len(items) else it["t1"]
             sub = dict(it, t1=nxt + 0.1)
             self.corner_label(frame, t, x_it, sub, x0 - 12 * S, y0 + h - 40 * S, maxw=min(w * 0.8, 560 * S), delay=0.45, a_all=a_all)
+        if it.get("chips"):
+            self.chips_row(frame, t, it, it["chips"], y0 + h + 58 * S, a_all=a_all)
 
     # ── timeline ────────────────────────────────────────────
     def st_timeline(self, frame, t, it):
@@ -608,3 +613,152 @@ class Layouts:
             ka, kui, _ = self.life(t, self.T(c["at"]), it["t1"], din=0.35)
             ch = self.chip_img(c["text"], "accent", px=30)
             self.paste(frame, ch, self.scx - ch.width / 2, self.sy0 + ah + 24 * S + (1 - kui) * 12 * S, ka * a_all)
+
+    # ── lineup ──────────────────────────────────────────────
+    def figure_img(self, src, h):
+        """A whole figure at height h (never cropped), sharpened when enlarged, its edges feathered into the dark."""
+        key = ("fig", src, int(h))
+        if key not in self._img:
+            im, _ = self.src_image(src)
+            if im is None:
+                return None
+            w = max(2, int(h * im.width / im.height))
+            up = h / im.height
+            out = im.convert("RGB").resize((w, int(h)), Image.LANCZOS)
+            if up > 1.15:
+                out = out.filter(ImageFilter.UnsharpMask(radius=1.6 * up, percent=70, threshold=2))
+            f = max(4, int(min(w, h) * 0.06))
+            ma = Image.new("L", out.size, 0)
+            ImageDraw.Draw(ma).rectangle([f, f, w - f, int(h) - 2], fill=255)
+            ma = ma.filter(ImageFilter.GaussianBlur(f * 0.6))
+            out = out.convert("RGBA")
+            out.putalpha(ma)
+            self._img[key] = out
+        return self._img[key]
+
+    def st_lineup(self, frame, t, it):
+        S = self.S
+        items = it["items"]
+        a_all, _, _ = self.life(t, items[0]["t"], it["t1"], din=0.4)
+        if a_all <= 0:
+            return
+        aw = self.sx1 - self.sx0
+        reserve = it.get("reserve", 90) * S
+        fh = it.get("fig_h", 600) * S
+        gap = it.get("gap", 60) * S
+        asp = []
+        for x_it in items:
+            im, _ = self.src_image(x_it["src"])
+            asp.append(im.width / im.height if im is not None else 0.6)
+        fh = min(fh, (aw - gap * (len(items) - 1)) / max(0.1, sum(asp)))
+        base = self.sy0 + (self.sy1 - self.sy0 - reserve - fh) / 2 + fh
+
+        def xs(k):                                            # left edges when the first k figures are on the stage
+            ws = [fh * a for a in asp[:k]]
+            x = self.scx - (sum(ws) + gap * (k - 1)) / 2
+            out = []
+            for w in ws:
+                out.append(x)
+                x += w + gap
+            return out
+
+        arrived = [i for i, x_it in enumerate(items) if t >= x_it["t"]]
+        k = len(arrived)
+        if k == 0:
+            return
+        pk = ease((t - items[k - 1]["t"]) / 0.7)
+        now, before = xs(k), (xs(k - 1) if k > 1 else xs(1))
+        BlendDraw = self.BlendDraw
+        kl = ease_out((t - items[0]["t"]) / 0.8, 3)
+        span = (aw * 0.42 + aw * 0.5 * min(1.0, (k - 1 + pk) / max(1, len(items) - 1))) if len(items) > 1 else aw * 0.6
+        BlendDraw(frame).line([(self.scx - span / 2 * kl, base + 4 * S), (self.scx + span / 2 * kl, base + 4 * S)],
+                              fill=self.C["accent"] + (int(255 * a_all),), width=max(1, int(4 * S)))
+        for i in arrived:
+            x_it = items[i]
+            fig = self.figure_img(x_it["src"], fh)
+            if fig is None:
+                continue
+            x = now[i] if i == k - 1 or k == 1 else before[i] + (now[i] - before[i]) * pk
+            a, ui, _ = self.life(t, x_it["t"], it["t1"], din=0.6)
+            self.paste(frame, fig, x, base - fh + (1 - ui) * 50 * S, a * a_all)
+            lab = self.label_img(x_it.get("label"), x_it.get("sub"), maxw=max(fig.width + 80 * S, 300 * S), scale=0.85)
+            ka, kui, _ = self.life(t, x_it["t"] + 0.4, it["t1"], din=0.35)
+            lx = clamp(x + fig.width / 2 - lab.width / 2, self.sx0 - 4 * S, self.sx1 - lab.width + 4 * S)
+            self.paste(frame, lab, lx, base + 22 * S + (1 - kui) * 10 * S, ka * a_all)
+
+    # ── reveal ──────────────────────────────────────────────
+    def st_reveal(self, frame, t, it):
+        """Close on the face, the picture filling the stage; then the camera pulls back to the whole portrait at one side,
+        and the label and chips arrive in the column beside it."""
+        S = self.S
+        x_it = it["items"][0]
+        a, _, _ = self.life(t, x_it["t"], it["t1"], din=0.6, dout=0.35)
+        if a <= 0:
+            return
+        asp = self.nat_aspect(x_it["src"], 0.5, 1.0)
+        aw, full_h = self.sx1 - self.sx0, self.sy1 - self.sy0 - 6 * S
+        h1 = full_h
+        w1 = min(h1 * asp, aw * 0.56)
+        h1 = w1 / asp
+        right = it.get("side", "right") == "right"
+        x1, y1 = (self.sx1 - w1 if right else self.sx0), self.sy0 + (full_h - h1) / 2
+        x0, y0, w0, h0 = self.sx0, self.sy0, aw, full_h
+        p = ease((t - (x_it["t"] + it.get("hold", 0.5))) / it.get("pull", 1.9))
+        x, y, w, h = x0 + (x1 - x0) * p, y0 + (y1 - y0) * p, w0 + (w1 - w0) * p, h0 + (h1 - h0) * p
+        f0, f1 = x_it.get("face", x_it.get("focus", (0.5, 0.3))), x_it.get("focus", (0.5, 0.42))
+        z0 = it.get("from_zoom", 1.5)
+        drift = 1.0 + 0.04 * self.progress(t, x_it["t"], it["t1"])
+        pic = self.cover_crop(x_it["src"], w, h, (z0 + (1.0 - z0) * p) * drift,
+                              (f0[0] + (f1[0] - f0[0]) * p, f0[1] + (f1[1] - f0[1]) * p))
+        if pic is None:
+            return
+        self.paste(frame, self.hairline(pic.copy(), alpha=int(200 * p)), x, y, a)
+        if p > 0.6:
+            kb = ease((p - 0.6) / 0.4)
+            self.BlendDraw(frame).line([(x + w / 2 - w / 2 * kb, y + h + 6 * S), (x + w / 2 + w / 2 * kb, y + h + 6 * S)],
+                                       fill=self.C["accent"] + (int(255 * a),), width=max(1, int(4 * S)))
+        settle = x_it["t"] + it.get("hold", 0.5) + it.get("pull", 1.9) * 0.75
+        cx = self.sx0 if right else x1 + w1 + 30 * S
+        cw = (x1 - 30 * S - self.sx0) if right else (self.sx1 - cx + 6 * S)
+        yy = y1 + h1 * 0.10
+        lab = self.corner_label(frame, t, dict(x_it, t=settle), it, cx, yy, maxw=cw, delay=0.0, a_all=a)
+        yy += (lab.height if lab is not None else 0) + 30 * S
+        if it.get("chips"):
+            self.chips_col(frame, t, it, it["chips"], cx, yy, a_all=a)
+
+    # ── full bleed ──────────────────────────────────────────
+    def st_fullbleed(self, frame, t, it):
+        """One photograph over the whole frame under a slow push-in, darkened at the top and bottom so the words and the
+        label stay legible; an optional stamp lands on its word."""
+        S = self.S
+        x_it = it["items"][0]
+        a, _, _ = self.life(t, x_it["t"], it["t1"], din=0.8, dout=0.4)
+        if a <= 0:
+            return
+        pic = self.kb(it, x_it, t, self.W, self.H, z=(1.0, 1.08))
+        if pic is None:
+            return
+        key = ("bleedshade", self.W, self.H)
+        if key not in self._img:
+            g = Image.new("L", (1, 256))
+            for yy in range(256):
+                v = yy / 255
+                g.putpixel((0, yy), int(255 * max(0.62 * clamp(1 - v / 0.42), 0.7 * clamp((v - 0.62) / 0.38), 0.18)))
+            shade = Image.new("RGBA", (self.W, self.H), (8, 8, 10, 255))
+            shade.putalpha(g.resize((self.W, self.H), Image.BICUBIC))
+            self._img[key] = shade
+        pic = pic.convert("RGBA")
+        pic.alpha_composite(self._img[key])
+        self.paste(frame, pic, 0, 0, a)
+        lab = self.label_img(x_it.get("label"), x_it.get("sub"), maxw=560 * S)
+        ka, kui, _ = self.life(t, x_it["t"] + 0.6, it["t1"], din=0.4)
+        self.paste(frame, lab, self.sx0 - (1 - kui) * 30 * S, self.sy1 - lab.height, ka * a)
+        if it.get("stamp"):
+            st = it["stamp"]
+            ks, kui, _ = self.life(t, self.T(st["at"]), it["t1"], din=0.45)
+            im = self.big_stamp(st["text"], st.get("px", 170))
+            if st.get("align") == "left":                     # tucked above the label, clear of the subject
+                sx, sy = self.sx0, self.sy1 - lab.height - im.height - 22 * S
+            else:
+                sx, sy = self.scx - im.width / 2, self.sy0 + (self.sy1 - self.sy0) * st.get("y", 0.30)
+            self.paste(frame, im, sx, sy + (1 - kui) * 20 * S, ks * a)

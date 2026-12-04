@@ -351,18 +351,18 @@
   ]
  },
  "sigurd_gram": {
-  "title": "Sigurd prüft das schwert Gram by Johannes Gehrts.jpg",
+  "title": "Sigurd prüft das Schwert Gram.png",
   "licence": "Public domain",
-  "creator": "Johannes Gehrts",
-  "date": "Published in 1901.",
-  "page": "https://commons.wikimedia.org/wiki/File:Sigurd_pr%C3%BCft_das_schwert_Gram_by_Johannes_Gehrts.jpg",
+  "creator": "Johannes Gehrts (1855–1921)",
+  "date": "1888-01-01",
+  "page": "https://commons.wikimedia.org/wiki/File:Sigurd_pr%C3%BCft_das_Schwert_Gram.png",
   "nonfree": false,
   "source": "wiki",
   "note": "Johannes Gehrts, 1901",
   "local": "assets/v8/sigurd_gram.jpg",
   "size": [
-   330,
-   264
+   1280,
+   1033
   ]
  },
  "cuchulain": {
@@ -558,6 +558,219 @@
   "size": [
    1165,
    2000
+  ]
+ },
+ "momotaro": {
+  "title": "Momotarō ehon.jpg",
+  "licence": "Public domain",
+  "creator": "国立国会図書館",
+  "date": "2019-01-12 11:44:52",
+  "page": "https://commons.wikimedia.org/wiki/File:Momotar%C5%8D_ehon.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "picture book, Japan",
+  "local": "assets/v8/momotaro.jpg",
+  "size": [
+   640,
+   899
+  ],
+  "crop": "right-hand page of the spread [0.5, 0, 1, 1]"
+ },
+ "theseus_pompeii": {
+  "title": "Wall painting - Theseus victorious over the Minotaur - Pompeii (VII 2 16) - Napoli MAN 9043 - 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "ArchaiOptix",
+  "date": "2018-10-07 14:43:41",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_Theseus_victorious_over_the_Minotaur_-_Pompeii_(VII_2_16)_-_Napoli_MAN_9043_-_01.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "wall painting, Pompeii, 1st century",
+  "local": "assets/v8/theseus_pompeii.jpg",
+  "size": [
+   1126,
+   567
+  ],
+  "crop": "cropped above the waist [0.1, 0.13, 0.98, 0.47]"
+ },
+ "lovelace": {
+  "title": "Ada Lovelace portrait.jpg",
+  "licence": "Public domain",
+  "creator": "Alfred Edward Chalon",
+  "date": "circa 1840date QS:P571,+1840-00-00T00:00:00Z/9,P1480,Q572790",
+  "page": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Alfred Edward Chalon, c. 1840",
+  "local": "assets/v8/lovelace.jpg",
+  "size": [
+   1280,
+   1839
+  ]
+ },
+ "kjohnson": {
+  "title": "Katherine Johnson at NASA, in 1966.jpg",
+  "licence": "Public domain",
+  "creator": "Adam Cuerden",
+  "date": "1966",
+  "page": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "NASA, 1966 (public domain)",
+  "local": "assets/v8/kjohnson.jpg",
+  "size": [
+   1280,
+   1614
+  ]
+ },
+ "ramanujan": {
+  "title": "Srinivasa Ramanujan-Add. MS a94 version2 (cropped).jpg",
+  "licence": "CC BY 4.0",
+  "creator": "Unknown authorUnknown author",
+  "date": "1913",
+  "page": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "passport photograph, c. 1919",
+  "local": "assets/v8/ramanujan.jpg",
+  "size": [
+   1280,
+   1707
+  ]
+ },
+ "famine": {
+  "title": "Irish potato famine Bridget O'Donnel.jpg",
+  "licence": "Public domain",
+  "creator": "Illustrated London News, December 22, 1849",
+  "date": "1849-12-22",
+  "page": "https://commons.wikimedia.org/wiki/File:Irish_potato_famine_Bridget_O%27Donnel.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Illustrated London News, 1849",
+  "local": "assets/v8/famine.jpg",
+  "size": [
+   1280,
+   1857
+  ]
+ },
+ "aldrin_moon": {
+  "title": "A Man on the Moon, AS11-40-5903.jpg",
+  "licence": "Public domain",
+  "creator": "Neil Armstrong",
+  "date": "1969-07-20",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Neil Armstrong, Apollo 11, 1969 (NASA, public domain)",
+  "local": "assets/v8/aldrin_moon.jpg",
+  "size": [
+   1280,
+   1536
+  ]
+ },
+ "arthur_ms": {
+  "title": "History of the Kings (f.75.v) King Arthur.jpg",
+  "licence": "CC0",
+  "creator": "{Jason Griffith}",
+  "date": "15th centurydate QS:P571,+1450-00-00T00:00:00Z/7",
+  "page": "https://commons.wikimedia.org/wiki/File:History_of_the_Kings_(f.75.v)_King_Arthur.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "manuscript, c. 1300s",
+  "local": "assets/v8/arthur_ms.jpg",
+  "size": [
+   330,
+   458
+  ]
+ },
+ "arthur_pyle": {
+  "title": "Arthur-Pyle How Arthur drew forth ye sword.JPG",
+  "licence": "Public domain",
+  "creator": "Howard Pyle",
+  "date": "1903date QS:P571,+1903-00-00T00:00:00Z/9",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_How_Arthur_drew_forth_ye_sword.JPG",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Howard Pyle, 1903",
+  "local": "assets/v8/arthur_pyle.jpg",
+  "size": [
+   1280,
+   1495
+  ]
+ },
+ "arthur_wyeth": {
+  "title": "Boys King Arthur - N. C. Wyeth - p16.jpg",
+  "licence": "Public domain",
+  "creator": "N. C. Wyeth",
+  "date": "1922",
+  "page": "https://commons.wikimedia.org/wiki/File:Boys_King_Arthur_-_N._C._Wyeth_-_p16.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "N. C. Wyeth, 1917",
+  "local": "assets/v8/arthur_wyeth.jpg",
+  "size": [
+   1280,
+   1592
+  ]
+ },
+ "gilgamesh_vase": {
+  "title": "Gilgamesh in a Sculptured Vase, Shara Temple, Tell Agrab, Iraq.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "date": "2019-03-14 10:34:14",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilgamesh_in_a_Sculptured_Vase,_Shara_Temple,_Tell_Agrab,_Iraq.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "carved vase, Tell Agrab, c. 2600 BCE",
+  "local": "assets/v8/gilgamesh_vase.jpg",
+  "size": [
+   1280,
+   817
+  ]
+ },
+ "achilles_wrath": {
+  "title": "Leon Benouville The Wrath of Achilles.jpg",
+  "licence": "Public domain",
+  "creator": "François-Léon Benouville",
+  "date": "1847",
+  "page": "https://commons.wikimedia.org/wiki/File:Leon_Benouville_The_Wrath_of_Achilles.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "François-Léon Benouville, 1847",
+  "local": "assets/v8/achilles_wrath.jpg",
+  "size": [
+   883,
+   521
+  ],
+  "crop": "cropped to head and shoulders [0.04, 0.02, 0.96, 0.34]"
+ },
+ "moana": {
+  "title": "Moana (character).png",
+  "licence": "Fair use",
+  "creator": "Disney",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:Moana_(character).png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Moana, Disney, 2016 (non-free)",
+  "local": "assets/v8/moana.jpg",
+  "size": [
+   216,
+   462
+  ]
+ },
+ "aang": {
+  "title": "Avatar Aang.png",
+  "licence": "Fair use",
+  "creator": "\"Avatar: The Last Airbender\" and all characters are owned by Nickelodeon Studios.",
+  "date": "13:02, 4 August 2010 (UTC)",
+  "page": "https://en.wikipedia.org/wiki/File:Avatar_Aang.png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Avatar: The Last Airbender (non-free)",
+  "local": "assets/v8/aang.jpg",
+  "size": [
+   307,
+   310
   ]
  }
 }
