@@ -1,6 +1,6 @@
 # Hero Archetypes: collage explainer
 
-> **Draft 8 (three-minute cut, in review).** *The Hero With Infinite Faces*, 1080×1920, about 3:05, re-narrated in the author's cloned voice with slightly more lyrical prose. 55 new hero pictures, each shown once, in thirteen different layouts (pinboard, split, lineup, timeline, spotlight, aperture, slats, map pins, triptych, salon, reveal, full bleed, redraw). Campbell's supernatural stages are now “in the myths, not in our lives”. The 540×960 preview is at `draft8/build/preview_540x960.mp4`; the 1080p final waits for approval.
+> **Draft 8 (three-minute cut, in review).** *The Hero With Infinite Faces*, 1080×1920, 3:11, re-narrated in the author's cloned voice with slightly more lyrical prose. 55 new hero pictures, each shown once, in thirteen different layouts (pinboard, split, lineup, timeline, spotlight, aperture, slats, map pins, triptych, salon, reveal, full bleed, redraw). Campbell's supernatural stages are now “in the myths, not in our lives”. The 540×960 preview is at `draft8/build/preview_540x960.mp4`; the 1080p final waits for approval.
 > Plan, with the eight notes and what was done about each: `draft8/PLAN.md` · layouts: `draft8/DESIGN.md` · script: `draft8/narration.md` · scenes: `draft8/scenes.yaml` · settings: `draft8/config.yaml` · image credits: `draft8/collage_sources.md` (and `assets/v8/credits.json`).
 >
 > | To change (draft 8) | Edit | Then run |
