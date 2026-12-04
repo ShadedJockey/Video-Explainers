@@ -1,0 +1,282 @@
+# Draft 8 stage (y 780–1430): what appears on each line of draft8/narration.md.
+# Times: s<section>.<line>[e][@fraction][±s]  or  s<section>.<line>~word  (the moment that word is spoken; |±s to shift).
+# Sources: v8:<id> (assets/v8, credits in assets/v8/credits.json) · file:<path> · still:<id> · book:Title|Author|Year (typographic plate)
+# Kinds for the hero pictures (tools/v8_layouts.py): spotlight · split · slats · timeline · pinboard · aperture · mappins · triptych · salon · redraw
+# Other kinds (tools/render_v8.py): cards · stages17 · schema · list · branches · quote · grid
+# Every hero picture on the stage is new to the series and appears once (the face wall at the end gathers them all).
+# Text in labels, chips and captions takes *italic* (titles of works); straight quotes are drawn as typographic ones.
+
+# ── I. A Thousand Faces ─────────────────────────────────────
+- kind: pinboard                     # old heroes from three traditions, dropped onto the stage like prints
+  at: s1.1-0.3
+  until: s1.1e+0.3
+  items:
+    - {src: v8:sigurd_gram, label: "Sigurd", sub: "Norse sagas · Johannes Gehrts, 1901", at: s1.1-0.25}
+    - {src: v8:tomoe, label: "Tomoe Gozen", sub: "*The Tale of the Heike* · print, 1797", at: s1.1~stories}
+    - {src: v8:robin_fairbanks, label: "Robin Hood", sub: "English ballads · film, 1922", at: s1.1~heroes}
+
+- kind: split                        # the two oldest heroes, one frame, cut on the diagonal
+  at: s1.2-0.3
+  until: s1.2e+0.3
+  max_h: 620
+  items:
+    - {src: v8:humbaba_relief, label: "Gilgamesh and Enkidu slay Humbaba", sub: "clay plaque, Babylonia, c. 1800–1600 BCE", at: s1.2-0.25, focus: [0.5, 0.45]}
+    - {src: v8:exekias, label: "Achilles and Penthesilea", sub: "amphora by Exekias, Athens, c. 530 BCE", at: s1.2~Achilles, focus: [0.5, 0.42]}
+
+- kind: slats                        # today's heroes arrive in slats, the second over the first
+  at: s1.3-0.3
+  until: s1.3e+0.3
+  aspect: 0.82
+  n: 5
+  items:
+    - {src: v8:samus, label: "Samus Aran", sub: "*Metroid*, Nintendo, 1986", at: s1.3~galaxies|-0.3, focus: [0.5, 0.35]}
+    - {src: v8:lara, label: "Lara Croft", sub: "*Tomb Raider*, 1996", at: s1.3~video|-0.1, focus: [0.5, 0.35]}
+
+- kind: cards
+  at: s1.4-0.25
+  until: s1.4e+0.3
+  max_h: 440
+  items:
+    - {src: file:assets/public_domain/campbell.png, label: "Joseph Campbell", sub: "American mythologist, 1904–1987"}
+    - {src: still:cover_hero1000, label: "The Hero with a Thousand Faces", sub: "first edition, 1949", at: s1.4~Hero}
+  caption: {text: "one figure, many lives", at: s1.4~figure}
+
+- kind: timeline                     # one Link for each era: the line glides past, and each cover reaches the centre
+  at: s1.5-0.3
+  until: s1.5e+0.3
+  move_from: s1.5~every
+  move_to: s1.5e-0.2
+  spacing: 330
+  pic_h: 400
+  items:
+    - {src: v8:z1986, year: 1986, label: "*The Legend of Zelda*"}
+    - {src: v8:z2002, year: 2002, label: "*The Wind Waker*"}
+    - {src: v8:z2006, year: 2006, label: "*Twilight Princess*"}
+    - {src: v8:z2011, year: 2011, label: "*Skyward Sword*"}
+    - {src: v8:z2023, year: 2023, label: "*Tears of the Kingdom*"}
+  caption: {text: "a new Link, the same old task", at: s1.5~same}
+
+- kind: stages17                     # the supernatural stages turn crimson; no strike-through, just "theirs, not ours"
+  at: s1.6-0.25
+  until: s1.7e+0.4
+  title: "Campbell's Monomyth: 17 Stages"
+  reveal: [s1.6-0.05, s1.6~stages|+0.5]
+  dim_at: s1.7~goddesses
+  highlight: ["Supernatural Aid", "Meeting with the Goddess", "Apotheosis", "The Magic Flight", "Rescue from Without"]
+  caption: {text: "goddesses and magic: in the myths, not in our lives", at: s1.7~not}
+
+- kind: schema
+  at: s1.8-0.25
+  until: s1.9e+0.5
+  book: "book:Objective Knowledge|Karl Popper|1972"
+  portrait: file:assets/public_domain/popper.jpg
+  steps:
+    - {sym: "P₁", label: "a problem", at: s1.8~problem}
+    - {sym: "TT", label: "a tentative theory", at: s1.8~tentative}
+    - {sym: "EE", label: "error elimination", at: s1.8~elimination}
+    - {sym: "P₂", label: "a new problem", at: s1.8~new}
+  extend_at: s1.9~never
+  chips:
+    - {text: "in real lives", at: s1.9~real, style: accent}
+    - {text: "in stories", at: s1.9~stories}
+
+# ── II. What Heroes Share ───────────────────────────────────
+- kind: spotlight                    # one picture, large, opening from its centre line; then the correction under it
+  at: s2.1-0.3
+  until: s2.2e+0.35
+  items:
+    - {src: v8:raiko_ogre, label: "Raikō and the ogre Shuten-dōji", sub: "Japanese legend · print by Totoya Hokkei, c. 1825", focus: [0.5, 0.4], zoom: [1.0, 1.1], pan: [0.05, 0, -0.05, 0]}
+  correction: {wrong: "how a monster fell", wrong_at: s2.2~Not, strike_at: s2.2~fell, right: "what the hero carries", right_at: s2.2~carries}
+
+- kind: aperture                     # a portrait opened through a widening circle; label and chips beside it
+  at: s2.3-0.3
+  until: s2.3e+0.3
+  side: left
+  r: 250
+  items:
+    - {src: v8:semmelweis, label: "Ignaz Semmelweis", sub: "physician, Vienna, 1847", focus: [0.5, 0.3], at: s2.3-0.25}
+  chips:
+    - {text: "childbed fever, accepted", at: s2.3~others, style: paper}
+    - {text: "wash your hands", at: s2.3~live, style: accent}
+
+- kind: split
+  at: s2.4-0.3
+  until: s2.4e+0.3
+  dir: "\\"
+  max_h: 600
+  items:
+    - {src: v8:ashitaka_boar, label: "Ashitaka faces the cursed boar", sub: "*Princess Mononoke*, Hayao Miyazaki, 1997", at: s2.4-0.25, tag: "face their fear", tag_at: s2.4~fear, focus: [0.42, 0.45]}
+    - {src: v8:wright_flight, label: "The first powered flight", sub: "the Wright brothers, Kitty Hawk, 1903", at: s2.4~correct|-0.15, tag: "correct their mistakes", tag_at: s2.4~mistakes|-0.1, focus: [0.55, 0.45]}
+
+- kind: spotlight
+  at: s2.5-0.3
+  until: s2.5e+0.4
+  items:
+    - {src: v8:nightingale, label: "Florence Nightingale", sub: "receiving the wounded at Scutari, Crimean War, c. 1855", focus: [0.5, 0.5], zoom: [1.12, 1.0]}
+  chips:
+    - {text: "for others", at: s2.5~others}
+    - {text: "the wells we all drink from", at: s2.5~wells, style: accent}
+
+- kind: mappins                      # cultures that never met, each with a hero of its own
+  at: s2.6-0.3
+  until: s2.6e+0.3
+  map: file:assets/v4/world_map.jpg
+  map_crop: [0.52, 0.22, 0.95, 0.62]   # the Old World of John Speed's world map (1626), without its allegorical border
+  max_h: 620
+  card: 170
+  items:
+    - {src: v8:cuchulain, label: "Cú Chulainn", sub: "Ireland", pos: [0.16, 0.28], card_at: [0.14, 0.62], at: s2.6~cultures}
+    - {src: v8:rostam_ashkabus, label: "Rostam", sub: "Persia", pos: [0.40, 0.48], card_at: [0.40, 0.80], at: s2.6~never}
+    - {src: v8:mulan_silk, label: "Hua Mulan", sub: "China", pos: [0.66, 0.43], card_at: [0.64, 0.78], at: s2.6~invent}
+    - {src: v8:momotaro, label: "Momotarō", sub: "Japan", pos: [0.83, 0.33], card_at: [0.86, 0.66], at: s2.6~same}
+
+- kind: list
+  at: s2.7-0.3
+  until: s2.7e+0.35
+  title: "In Biology"
+  title_at: s2.7-0.3
+  term: "convergent evolution"
+  term_at: s2.7~convergent
+  items: []
+
+- kind: branches
+  at: s2.8-0.25
+  until: s2.8e+0.4
+  root: "a common ancestor, more than 500 million years ago, with simple eyespots"
+  root_at: s2.8~ancestor
+  tips: ["octopus", "human"]
+  tip_at: [s2.8~octopus, s2.8~human]
+  tip_imgs: [pool:wellcome_brpt26pk, pool:wellcome_bn5ttgm8]
+  tip_subs: ["engraving", "section of the eye, 1875"]
+  solution: "camera eye"
+  solution_at: s2.8~camera
+
+- kind: triptych                     # panels open like shutters, one after another
+  at: s2.9-0.3
+  until: s2.9e+0.3
+  max_h: 470
+  items:
+    - {src: v8:theseus_pompeii, label: "Theseus", sub: "freed Athens from the Minotaur · Pompeii, 1st century", at: s2.9~converge, focus: [0.5, 0.35]}
+    - {src: v8:gojo_bridge, label: "Yoshitsune and Benkei", sub: "Gojō Bridge, Kyoto · Kuniyoshi, c. 1848", at: s2.9~everywhere, focus: [0.5, 0.45]}
+  chips:
+    - {text: "a problem that plagues their people", at: s2.9~plagues}
+    - {text: "others failed", at: s2.9~failed}
+    - {text: "or turned away", at: s2.9~turned, style: accent}
+
+- kind: spotlight
+  at: s2.10-0.3
+  until: s2.10e+0.4
+  items:
+    - {src: v8:tubman, label: "Harriet Tubman", sub: "escaped slavery in 1849, then went back for others · c. 1895", focus: [0.5, 0.32], zoom: [1.0, 1.08], pan: [0, 0.03, 0, -0.03]}
+  chips:
+    - {text: "a moral value", at: s2.10~moral}
+    - {text: "a place in the problem", at: s2.10~place, style: accent}
+
+# ── III. Correcting Errors ──────────────────────────────────
+- kind: salon                        # a gallery wall of real problem-solvers, hung one by one, then dimmed
+  at: s3.1-0.3
+  until: s3.1e+0.4
+  dim_at: s3.1~though
+  dim_chip: "most societies hold them back"
+  items:
+    - {src: v8:seacole, label: "Mary Seacole", sub: "nurse, Jamaica and Crimea, 1850s", at: s3.1-0.25}
+    - {src: v8:lovelace, label: "Ada Lovelace", sub: "first published program, 1843", at: s3.1~converge}
+    - {src: v8:tesla, label: "Nikola Tesla", sub: "alternating current, 1880s", at: s3.1~centuries}
+    - {src: v8:ramanujan, label: "Srinivasa Ramanujan", sub: "mathematician, India, 1910s", at: s3.1~continents}
+    - {src: v8:henson, label: "Matthew Henson", sub: "Arctic explorer, 1909", at: s3.1~individuals}
+    - {src: v8:kjohnson, label: "Katherine Johnson", sub: "orbital mathematics, NASA, 1960s", at: s3.1~capacity}
+
+- kind: cards
+  at: s3.2-0.25
+  until: s3.2e+0.3
+  max_h: 380
+  items:
+    - {src: "book:Conjectures and Refutations|Karl Popper|1963", label: "Conjectures and Refutations", sub: "Karl Popper, 1963"}
+  chips:
+    - {text: "find the error", at: s3.2~finding}
+    - {text: "correct it", at: s3.2~correcting, style: accent}
+
+- kind: spotlight
+  at: s3.3-0.3
+  until: s3.4e+0.4
+  side: right
+  items:
+    - {src: v8:douglass, label: "Frederick Douglass", sub: "taught himself to read, escaped slavery, argued for abolition · c. 1870", focus: [0.5, 0.3], zoom: [1.0, 1.1]}
+  chips:
+    - {text: "in themselves", at: s3.3~themselves}
+    - {text: "better than their culture", at: s3.3~better}
+    - {text: "a revolutionary force", at: s3.4~revolutionary, style: accent}
+
+- kind: cards
+  at: s3.5-0.3
+  until: s3.5~every|-0.1
+  max_h: 400
+  items:
+    - {src: file:assets/public_domain/deutsch.jpg, label: "David Deutsch", sub: "physicist, Oxford, born 1953"}
+    - {src: still:cover_boi, label: "The Beginning of Infinity", sub: "David Deutsch, 2011", at: s3.5~further}
+
+- kind: quote
+  at: s3.5~every|-0.3
+  until: s3.5e+0.4
+  text: "All evils are caused by insufficient knowledge."
+  by: 'David Deutsch, *The Beginning of Infinity* (2011), ch. 9, "Optimism"'
+  at_text: s3.5~every
+
+- kind: triptych
+  at: s3.6-0.3
+  until: s3.6e+0.3
+  max_h: 500
+  items:
+    - {src: v8:jason_rosa, label: "a monster", sub: "Jason and the dragon · Salvator Rosa, c. 1663", at: s3.6~monster, focus: [0.5, 0.45]}
+    - {src: v8:famine, label: "a famine", sub: "Ireland · *Illustrated London News*, 1849", at: s3.6~famine, focus: [0.5, 0.4]}
+    - {src: v8:hassall_water, label: "a disease", sub: "water from the Broad Street pump · A. H. Hassall, 1855", at: s3.6~disease, focus: [0.5, 0.5]}
+  caption: {text: "each a problem waiting to be understood", at: s3.6~waiting}
+
+- kind: spotlight
+  at: s3.7-0.3
+  until: s3.7e+0.6
+  items:
+    - {src: v8:aldrin_moon, label: "Buzz Aldrin on the Moon", sub: "Apollo 11, 1969 · photograph by Neil Armstrong", focus: [0.5, 0.42], zoom: [1.0, 1.12]}
+  stamp: {text: "REACH", at: s3.7~reach}
+
+# ── IV. Infinite Faces ──────────────────────────────────────
+- kind: redraw                       # one hero redrawn across the centuries: each version steps in over the last
+  at: s4.1-0.3
+  until: s4.1e+0.35
+  items:
+    - {src: v8:arthur_ms, year: "c. 1300s", label: "King Arthur", sub: "manuscript chronicle", at: s4.1-0.25}
+    - {src: v8:arthur_pyle, year: 1903, label: "King Arthur", sub: "Howard Pyle", at: s4.1~maps}
+    - {src: v8:arthur_wyeth, year: 1917, label: "King Arthur", sub: "N. C. Wyeth", at: s4.1~redrawing}
+
+- kind: split
+  at: s4.2-0.3
+  until: s4.2e+0.3
+  max_h: 600
+  items:
+    - {src: v8:gilgamesh_vase, label: "Gilgamesh (as often identified)", sub: "carved vase, Tell Agrab, Iraq, c. 2600 BCE", at: s4.2-0.25, tag: "a tyrant", tag_at: s4.2~tyrant, focus: [0.5, 0.45]}
+    - {src: v8:achilles_wrath, label: "The Wrath of Achilles", sub: "François-Léon Benouville, 1847", at: s4.2~Achilles|-0.15, tag: "his pride", tag_at: s4.2~pride, focus: [0.5, 0.45]}
+
+- kind: list
+  at: s4.3-0.3
+  until: s4.3e+0.4
+  title: "Better Stories"
+  title_at: s4.3~better
+  term: "error-correction"
+  term_at: s4.3~error
+  items: []
+
+- kind: grid
+  at: s4.4-0.3
+  until: s4.4e+0.3
+  cols: 4
+  rows: 3
+  caption: {text: "a thousand faces", at: s4.4~thousand}
+  extra: [v8:san_sky, v8:ashitaka_yakul, v8:pazu_doves, v8:pazu_sheeta, v8:san_leap, v8:moana, v8:aang, v8:yoshitsune_moon, v8:yasumasa,
+          v8:rostam_aim, v8:endurance_ice, v8:jenner, v8:mccandless, v8:earhart]
+
+- kind: grid
+  at: s4.5-0.25
+  until: end-6.6
+  cols: 4
+  rows: 3
+  subdivide: [s4.5~anyone, s4.5~soluble, s4.5~never, s4.6~infinite]

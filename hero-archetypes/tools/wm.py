@@ -13,6 +13,7 @@ _last = {"t": 0.0}
 
 
 def get(url, params=None, stream=False, min_gap=1.2, tries=8):
+    url = url.replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")   # same files; thumb.* is not on the allowlist
     for attempt in range(tries):
         wait = _last["t"] + min_gap - time.time()
         if wait > 0:
@@ -66,7 +67,7 @@ def commons_info(title, api=COMMONS, thumb=None):
 def wiki_page_image(article):
     """Lead image file name of an English Wikipedia article."""
     j = get(ENWIKI, {"action": "query", "format": "json", "titles": article, "prop": "pageimages",
-                     "piprop": "name|original", "redirects": 1}).json()
+                     "piprop": "name|original", "pilicense": "any", "redirects": 1}).json()
     page = next(iter(j["query"]["pages"].values()))
     name = page.get("pageimage")
     return name

@@ -1,0 +1,563 @@
+{
+ "mccandless": {
+  "title": "Bruce McCandless II during EVA in 1984.jpg",
+  "licence": "Public domain",
+  "creator": "NASA",
+  "date": "Taken on 11 February 1984",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "NASA, 1984 (public domain)",
+  "local": "assets/v8/mccandless.jpg",
+  "size": [
+   1280,
+   1280
+  ]
+ },
+ "robin_fairbanks": {
+  "title": "Fairbanks Robin Hood standing by wall w sword.jpg",
+  "licence": "Public domain",
+  "creator": "United Artists, cinematographers Arthur Edeson &amp; Charles Richardson",
+  "date": "1922",
+  "page": "https://commons.wikimedia.org/wiki/File:Fairbanks_Robin_Hood_standing_by_wall_w_sword.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Douglas Fairbanks in Robin Hood, 1922",
+  "local": "assets/v8/robin_fairbanks.jpg",
+  "size": [
+   330,
+   408
+  ]
+ },
+ "tomoe": {
+  "title": "Iwai Kumesaburo in the Role of Lady Tomoe",
+  "creator": "Utagawa Kunimasa",
+  "date": "1797",
+  "licence": "Public domain (CC0), Art Institute of Chicago",
+  "page": "https://www.artic.edu/artworks/23470",
+  "source": "aic",
+  "note": "Utagawa Kunimasa, 1797",
+  "local": "assets/v8/tomoe.jpg",
+  "size": [
+   1383,
+   2000
+  ]
+ },
+ "raiko_ogre": {
+  "title": "Raiko (Minamoto no Yorimitsu) and the demon kite",
+  "creator": "Totoya Hokkei",
+  "date": "c. 1825",
+  "licence": "Public domain (CC0), Art Institute of Chicago",
+  "page": "https://www.artic.edu/artworks/81011",
+  "source": "aic",
+  "note": "Totoya Hokkei, c. 1825",
+  "local": "assets/v8/raiko_ogre.jpg",
+  "size": [
+   1686,
+   1935
+  ]
+ },
+ "wright_flight": {
+  "title": "[First flight, 120 feet in 12 seconds, 10:35 a.m.; Kitty Hawk, North Carolina]",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "date": "1903",
+  "page": "https://www.loc.gov/item/00652085/",
+  "source": "loc",
+  "note": "John T. Daniels, Kitty Hawk, 17 December 1903",
+  "local": "assets/v8/wright_flight.jpg",
+  "size": [
+   1024,
+   738
+  ]
+ },
+ "jason_rosa": {
+  "title": "Jason and the Dragon",
+  "creator": "Salvator Rosa (Italian, 1615–1673)",
+  "date": "c. 1663",
+  "licence": "CC0, Cleveland Museum of Art",
+  "page": "https://clevelandart.org/art/1966.730",
+  "source": "cma",
+  "note": "Salvator Rosa, c. 1663",
+  "local": "assets/v8/jason_rosa.jpg",
+  "size": [
+   1323,
+   2000
+  ]
+ },
+ "gojo_bridge": {
+  "title": "The Young Yoshitsune defeats Benkei at Gojo Bridge",
+  "creator": "Utagawa Kuniyoshi",
+  "date": "c. 1848",
+  "licence": "Public domain (CC0), Art Institute of Chicago",
+  "page": "https://www.artic.edu/artworks/49141",
+  "source": "aic",
+  "note": "Utagawa Kuniyoshi, c. 1848",
+  "local": "assets/v8/gojo_bridge.jpg",
+  "size": [
+   1686,
+   829
+  ]
+ },
+ "tesla": {
+  "title": "Nicola Tesla",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "date": "1900-01-01",
+  "page": "https://www.loc.gov/item/2014684845/",
+  "source": "loc",
+  "note": "photograph, c. 1890–1900",
+  "local": "assets/v8/tesla.jpg",
+  "size": [
+   745,
+   1024
+  ]
+ },
+ "jenner": {
+  "title": "Edward Jenner. Line engraving by A. M. Monsaldi after J. Northcote and J. R. Smith.",
+  "licence": "PDM, Wellcome Collection",
+  "page": "https://wellcomecollection.org/works/w229n64w",
+  "source": "wel",
+  "note": "engraving after James Northcote",
+  "local": "assets/v8/jenner.jpg",
+  "size": [
+   1525,
+   2000
+  ]
+ },
+ "henson": {
+  "title": "Matthew A. Henson",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "date": "1910",
+  "page": "https://www.loc.gov/item/2018646109/",
+  "source": "loc",
+  "note": "trading card, 1910",
+  "local": "assets/v8/henson.jpg",
+  "size": [
+   797,
+   1024
+  ]
+ },
+ "douglass": {
+  "title": "[Frederick Douglass, head-and-shoulders portrait, facing right]",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "date": "1870",
+  "page": "https://www.loc.gov/item/2004671911/",
+  "source": "loc",
+  "note": "photograph, c. 1870",
+  "local": "assets/v8/douglass.jpg",
+  "size": [
+   665,
+   1024
+  ]
+ },
+ "hassall_water": {
+  "title": "Water from a pump in Broad Street, Golden Square, London.",
+  "licence": "CC-BY, Wellcome Collection",
+  "page": "https://wellcomecollection.org/works/r62e8ty8",
+  "source": "wel",
+  "note": "Arthur Hill Hassall, 1855",
+  "local": "assets/v8/hassall_water.jpg",
+  "size": [
+   1488,
+   2000
+  ]
+ },
+ "yoshitsune_moon": {
+  "title": "Yoshitsune Awaits Benkei at Gojo Bridge",
+  "creator": "Utagawa Hiroshige",
+  "date": "c. 1840",
+  "licence": "Public domain (CC0), Art Institute of Chicago",
+  "page": "https://www.artic.edu/artworks/47712",
+  "source": "aic",
+  "note": "Utagawa Hiroshige, c. 1840",
+  "local": "assets/v8/yoshitsune_moon.jpg",
+  "size": [
+   1686,
+   1309
+  ]
+ },
+ "yasumasa": {
+  "title": "Fujiwara no Yasumasa Playing His Flute in the Moonlight",
+  "creator": "Tsukioka Yoshitoshi",
+  "date": "About 1883",
+  "licence": "Public domain (CC0), Art Institute of Chicago",
+  "page": "https://www.artic.edu/artworks/102619",
+  "source": "aic",
+  "note": "Tsukioka Yoshitoshi, 1883",
+  "local": "assets/v8/yasumasa.jpg",
+  "size": [
+   843,
+   439
+  ]
+ },
+ "nightingale": {
+  "title": "Florence Nightingale receiving wounded soldiers at Scutari Hospital. Colour lithograph after J. Barrett.",
+  "licence": "PDM, Wellcome Collection",
+  "page": "https://wellcomecollection.org/works/rwayefax",
+  "source": "wel",
+  "note": "lithograph, c. 1855",
+  "local": "assets/v8/nightingale.jpg",
+  "size": [
+   1600,
+   1148
+  ]
+ },
+ "endurance_ice": {
+  "title": "Shackleton's expedition to the Antarctic Endurance squeezed between an ice jam.",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "date": "1916-01-01",
+  "page": "https://www.loc.gov/item/2013646123/",
+  "source": "loc",
+  "note": "Frank Hurley, 1915",
+  "local": "assets/v8/endurance_ice.jpg",
+  "size": [
+   508,
+   640
+  ]
+ },
+ "ashitaka_boar": {
+  "title": "mononoke003",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/mononoke003.jpg",
+  "source": "gh",
+  "note": "Princess Mononoke, Hayao Miyazaki, 1997",
+  "local": "assets/v8/ashitaka_boar.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "san_leap": {
+  "title": "mononoke015",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/mononoke015.jpg",
+  "source": "gh",
+  "note": "Princess Mononoke, 1997",
+  "local": "assets/v8/san_leap.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "san_sky": {
+  "title": "mononoke049",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/mononoke049.jpg",
+  "source": "gh",
+  "note": "Princess Mononoke, 1997",
+  "local": "assets/v8/san_sky.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "ashitaka_yakul": {
+  "title": "mononoke048",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/mononoke048.jpg",
+  "source": "gh",
+  "note": "Princess Mononoke, 1997",
+  "local": "assets/v8/ashitaka_yakul.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "pazu_doves": {
+  "title": "laputa006",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/laputa006.jpg",
+  "source": "gh",
+  "note": "Castle in the Sky, Hayao Miyazaki, 1986",
+  "local": "assets/v8/pazu_doves.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "pazu_sheeta": {
+  "title": "laputa034",
+  "licence": "Studio Ghibli free-use still (www.ghibli.jp/info/013344/)",
+  "page": "https://www.ghibli.jp/gallery/laputa034.jpg",
+  "source": "gh",
+  "note": "Castle in the Sky, 1986",
+  "local": "assets/v8/pazu_sheeta.jpg",
+  "size": [
+   1920,
+   1038
+  ]
+ },
+ "endurance_night": {
+  "title": "A night photograph of the Endurance",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "page": "https://www.loc.gov/item/91796403/",
+  "source": "url",
+  "note": "Frank Hurley, Imperial Trans-Antarctic Expedition, 1915",
+  "local": "assets/v8/endurance_night.jpg",
+  "size": [
+   2000,
+   1604
+  ]
+ },
+ "earhart": {
+  "title": "Amelia Earhart",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "page": "https://www.loc.gov/item/2004671909/",
+  "source": "url",
+  "note": "portrait, 1928",
+  "local": "assets/v8/earhart.jpg",
+  "size": [
+   1164,
+   1536
+  ]
+ },
+ "tubman": {
+  "title": "Portrait of Harriet Tubman",
+  "licence": "Library of Congress, no known restrictions on publication",
+  "page": "https://www.loc.gov/item/2018645051/",
+  "source": "url",
+  "note": "H. Seymour Squyer, c. 1895",
+  "local": "assets/v8/tubman.jpg",
+  "size": [
+   653,
+   1024
+  ]
+ },
+ "rostam_ashkabus": {
+  "title": "Rustam meets the challenge of Ashkabus, from a Shah-nama (Book of Kings) of Firdausi (Persian, about 934–1020)",
+  "creator": "",
+  "date": "c. 1590–1600",
+  "licence": "CC0, Cleveland Museum of Art",
+  "page": "https://clevelandart.org/art/1960.199",
+  "source": "cma",
+  "note": "Shahnama, Iran, c. 1590–1600",
+  "local": "assets/v8/rostam_ashkabus.jpg",
+  "size": [
+   971,
+   1224
+  ]
+ },
+ "rostam_aim": {
+  "title": "Rustam Takes Aim at Ashkabus, from a Shah-nama (Book of Kings)",
+  "creator": "",
+  "date": "c. 1425–50",
+  "licence": "CC0, Cleveland Museum of Art",
+  "page": "https://clevelandart.org/art/2020.204",
+  "source": "cma",
+  "note": "Shahnama, c. 1425–50",
+  "local": "assets/v8/rostam_aim.jpg",
+  "size": [
+   2000,
+   985
+  ]
+ },
+ "sigurd_gram": {
+  "title": "Sigurd prüft das schwert Gram by Johannes Gehrts.jpg",
+  "licence": "Public domain",
+  "creator": "Johannes Gehrts",
+  "date": "Published in 1901.",
+  "page": "https://commons.wikimedia.org/wiki/File:Sigurd_pr%C3%BCft_das_schwert_Gram_by_Johannes_Gehrts.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Johannes Gehrts, 1901",
+  "local": "assets/v8/sigurd_gram.jpg",
+  "size": [
+   330,
+   264
+  ]
+ },
+ "cuchulain": {
+  "title": "Cuchulain in Battle.jpg",
+  "licence": "Public domain",
+  "creator": "Joseph Christian Leyendecker (1874 - 1951)",
+  "date": "1911date QS:P571,+1911-00-00T00:00:00Z/9",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuchulain_in_Battle.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "J. C. Leyendecker, 1911",
+  "local": "assets/v8/cuchulain.jpg",
+  "size": [
+   960,
+   1382
+  ]
+ },
+ "humbaba_relief": {
+  "title": "Gilgamesh and Enkidu slaying Humbaba at the Cedar Forest. From Iraq; purchase. 19th-17th century BCE. Vorderasiatisches Museum, Berlin.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "date": "2019-07-20 15:30:10",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilgamesh_and_Enkidu_slaying_Humbaba_at_the_Cedar_Forest._From_Iraq;_purchase._19th-17th_century_BCE._Vorderasiatisches_Museum,_Berlin.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "terracotta plaque, Old Babylonian, 19th–17th century BCE",
+  "local": "assets/v8/humbaba_relief.jpg",
+  "size": [
+   1280,
+   755
+  ]
+ },
+ "exekias": {
+  "title": "Exekias - ABV 143 1 - Achilleus and Penthesilea - Oinopion and Dionysos - London BM 1836-0224-127 - 03.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "ArchaiOptix",
+  "date": "2016-02-12 13:45:10",
+  "page": "https://commons.wikimedia.org/wiki/File:Exekias_-_ABV_143_1_-_Achilleus_and_Penthesilea_-_Oinopion_and_Dionysos_-_London_BM_1836-0224-127_-_03.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Exekias, amphora, Athens, c. 530 BCE",
+  "local": "assets/v8/exekias.jpg",
+  "size": [
+   1280,
+   1609
+  ]
+ },
+ "samus": {
+  "title": "Samus Aran.png",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:Samus_Aran.png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Metroid, Nintendo (non-free, used for commentary)",
+  "local": "assets/v8/samus.jpg",
+  "size": [
+   214,
+   467
+  ]
+ },
+ "lara": {
+  "title": "LaraCroftInfobox.png",
+  "licence": "Fair use",
+  "creator": "Aspyr",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:LaraCroftInfobox.png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Tomb Raider (non-free, used for commentary)",
+  "local": "assets/v8/lara.jpg",
+  "size": [
+   241,
+   414
+  ]
+ },
+ "z1986": {
+  "title": "Legend of zelda cover (with cartridge) gold.png",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:Legend_of_zelda_cover_(with_cartridge)_gold.png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "The Legend of Zelda, 1986 (non-free cover)",
+  "local": "assets/v8/z1986.jpg",
+  "size": [
+   266,
+   379
+  ]
+ },
+ "z2002": {
+  "title": "The Legend of Zelda The Wind Waker.jpg",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_The_Wind_Waker.jpg",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "The Wind Waker, 2002 (non-free cover)",
+  "local": "assets/v8/z2002.jpg",
+  "size": [
+   256,
+   309
+  ]
+ },
+ "z2006": {
+  "title": "The Legend of Zelda Twilight Princess Game Cover.jpg",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Twilight Princess, 2006 (non-free cover)",
+  "local": "assets/v8/z2006.jpg",
+  "size": [
+   250,
+   354
+  ]
+ },
+ "z2011": {
+  "title": "Legend of Zelda Skyward Sword boxart.png",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:Legend_of_Zelda_Skyward_Sword_boxart.png",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Skyward Sword, 2011 (non-free cover)",
+  "local": "assets/v8/z2011.jpg",
+  "size": [
+   258,
+   387
+  ]
+ },
+ "z2023": {
+  "title": "The Legend of Zelda Tears of the Kingdom cover.jpg",
+  "licence": "Fair use",
+  "creator": "",
+  "date": "",
+  "page": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+  "nonfree": true,
+  "source": "wiki",
+  "note": "Tears of the Kingdom, 2023 (non-free cover)",
+  "local": "assets/v8/z2023.jpg",
+  "size": [
+   268,
+   372
+  ]
+ },
+ "semmelweis": {
+  "title": "Borsos & Doctor Semmelweis Ignác cropped.jpg",
+  "licence": "Public domain",
+  "creator": "József Borsos / Albert Doctor",
+  "date": "1860date QS:P571,+1860-00-00T00:00:00Z/9",
+  "page": "https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "photograph by Borsos and Doctor, 1860",
+  "local": "assets/v8/semmelweis.jpg",
+  "size": [
+   1280,
+   1329
+  ]
+ },
+ "seacole": {
+  "title": "Mary Jane Seacole.jpeg",
+  "licence": "Public domain",
+  "creator": "Unknown authorUnknown author",
+  "date": "before 1881date QS:P,+1881-00-00T00:00:00Z/7,P1326,+1881-00-",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Jane_Seacole.jpeg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "Mary Seacole",
+  "local": "assets/v8/seacole.jpg",
+  "size": [
+   306,
+   510
+  ]
+ },
+ "mulan_silk": {
+  "title": "Mulan, 18th century, ink and colors on silk.jpg",
+  "licence": "Public domain",
+  "creator": "",
+  "date": "18th centurydate QS:P571,+1750-00-00T00:00:00Z/7",
+  "page": "https://commons.wikimedia.org/wiki/File:Mulan,_18th_century,_ink_and_colors_on_silk.jpg",
+  "nonfree": false,
+  "source": "wiki",
+  "note": "ink and colours on silk, 18th century",
+  "local": "assets/v8/mulan_silk.jpg",
+  "size": [
+   1165,
+   2000
+  ]
+ }
+}

@@ -59,6 +59,13 @@
 #   ./render.sh v7-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v7_vertical.mp4
 #   ./render.sh v7-still [--safe] s4.9~studies   single frames (seconds or refs) → draft7/build/still_*.png
 #   ./render.sh v7-docs      regenerate draft7/collage_sources.md
+#   ./render.sh v8-voice     the three-minute narration in your cloned voice → draft8/build/vo.wav, timing.json, voice_report.md
+#   ./render.sh v8-align     word timings for on-screen sync → draft8/build/words.json (run after v8-voice)
+#   ./render.sh v8-images    download the draft 8 hero pictures → assets/v8/ (licences in assets/v8/credits.json)
+#   ./render.sh v8-sound     score snapped to the chapter cards + Aurora Bloom → draft8/build/sound_bed.wav, transitions.wav
+#   ./render.sh v8-preview   540×960 preview → draft8/build/preview_540x960.mp4
+#   ./render.sh v8-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v8_vertical.mp4
+#   ./render.sh v8-still [--safe] s2.4~fear   single frames (seconds or refs) → draft8/build/still_*.png
 set -euo pipefail
 cd "$(dirname "$0")"
 PY=.venv/bin/python
@@ -133,6 +140,13 @@ case "${1:-preview}" in
   v7-final)   $PY tools/render_v7.py final ;;
   v7-still)   $PY tools/render_v7.py still "${@:2}" ;;
   v7-docs)    $PY tools/v7_docs.py ;;
+  v8-voice)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v8_voice.py ;;
+  v8-align)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v8_align.py ;;
+  v8-images)  $PY tools/harvest_v8.py ;;
+  v8-sound)   $PY tools/make_sound_v8.py "${@:2}" ;;
+  v8-preview) $PY tools/render_v8.py preview ;;
+  v8-final)   $PY tools/render_v8.py final ;;
+  v8-still)   $PY tools/render_v8.py still "${@:2}" ;;
   all)      $PY tools/make_cutouts.py && $PY tools/make_voiceover.py && $PY tools/make_docs.py && $PY tools/render.py final ;;
   *) sed -n '2,61p' "$0"; exit 1 ;;
 esac
