@@ -1,18 +1,22 @@
 # Hero Archetypes: collage explainer
 
-> **Draft 6 is the finished film.** *The Hero With Infinite Faces*, 1080×1920, 30 fps, 5:54, narrated in the author's own cloned voice → `final/hero_infinite_faces_v6_vertical.mp4`. A title, seven chapters (each opened by a chapter card and the Aurora Bloom), a closing title and further reading; an original generated score; every person and work labelled; TikTok-safe layout.
-> Design: `draft6/DESIGN.md` · script: `draft6/narration.md` · what appears on each line: `draft6/scenes.yaml` · settings: `draft6/config.yaml` · captions: `draft6/hero_infinite_faces_v6.srt` · image credits: `draft6/collage_sources.md` · sources for on-screen facts: `sources.md` (H1–H22) · ideas: `THEMES_SYNTHESIS.md`.
+> **Draft 7 is the finished film.** *The Hero With Infinite Faces*, 1080×1920, 30 fps, about 6:35, narrated in the author's own cloned voice → `final/hero_infinite_faces_v7_vertical.mp4`. Rebuilt from draft 6 after the author's notes: a smoother script with spoken bridges between chapters, one whole sentence on screen at a time (balanced lines, never cut off), typographic quotation marks and italic titles, Title Case chapter titles, one example of biological convergence (the camera eye), and soft chapter changes (hold, dissolve into a dimmed background, card, dissolve) with a score that marks each chapter.
+> Design: `draft7/DESIGN.md` · findings, plan and checklist: `draft7/PLAN.md` · the prompt that drove the rebuild: `draft7/PROMPT.md` · script: `draft7/narration.md` · what appears on each line: `draft7/scenes.yaml` · settings: `draft7/config.yaml` · captions: `draft7/hero_infinite_faces_v7.srt` · image credits: `draft7/collage_sources.md` · sources for on-screen facts: `sources.md` (H1–H25) · ideas: `THEMES_SYNTHESIS.md`.
 >
-> | To change (draft 6) | Edit | Then run |
+> | To change (draft 7) | Edit | Then run |
 > |---|---|---|
-> | Narration wording | `draft6/narration.md` | `./render.sh v6-voice`, `./render.sh v6-align`, then `v6-final` |
-> | Pauses after particular lines, pronunciations | `pause_after:` / `pronunciations:` in `draft6/config.yaml` | `./render.sh v6-voice`, `v6-align`, `v6-final` |
-> | Which picture, label, chip or diagram step appears, and on which word | `draft6/scenes.yaml` (refs like `s4.6~studies`, `s1.3e`, `s2.1+0.4`) | `./render.sh v6-still --safe s4.6~studies`, then `v6-final` |
-> | Score level, ducking, chapter-card sound | `music:` / `transition:` in `draft6/config.yaml` | `./render.sh v6-final` |
-> | A music file instead of the generated score | put it at the path in `music: file:` (`draft6/config.yaml`) | `./render.sh v6-final` |
-> | Series name | `series_name:` in `draft6/config.yaml` (blank) | `./render.sh v6-final` |
+> | Narration wording | `draft7/narration.md` (one sentence per `>` line; `*…*` for titles of works, `**…**` for bold) | `./render.sh v7-voice`, `./render.sh v7-align`, then `v7-final` |
+> | Pauses after particular lines, pronunciations, the gap between chapters | `pause_after:` / `pronunciations:` / `gap_between_sections:` in `draft7/config.yaml` | `./render.sh v7-voice`, `v7-align`, `v7-final` |
+> | Which picture, label, chip or diagram step appears, and on which word | `draft7/scenes.yaml` (refs like `s4.9~studies`, `s1.3e`, `s2.1+0.4`; `*italic*` and straight quotes are drawn typographically) | `./render.sh v7-still --safe s4.9~studies`, then `v7-final` |
+> | How a sentence breaks into rows | the break costs in `wrap_balanced` (`tools/render_v7.py`) | `./render.sh v7-still s3.3~camera` |
+> | Score level, ducking, chapter-card sound | `music:` / `transition:` in `draft7/config.yaml` | `./render.sh v7-final` |
+> | Voice compressor and limiter, loudness target | `mix_audio` in `tools/render_v7.py` (it prints a one-line summary of each stage) | `./render.sh v7-final` |
+> | Leave a picture out of the background collage | add its id to `exclude_ids:` under `collage:` in `draft7/config.yaml` | `./render.sh v7-final` |
+> | A music file instead of the generated score | put it at the path in `music: file:` (`draft7/config.yaml`) | `./render.sh v7-final` |
 >
-> The voice reference recording stays in `assets/private/` (git-ignored, never committed). The final render uses all CPU cores (`JOBS=4` by default) and a two-pass encode sized to stay under GitHub's 100 MB limit.
+> The voice reference recording stays in `assets/private/` (git-ignored, never committed). Lines whose words are unchanged from draft 6 reuse the draft 6 takes. The final render uses all CPU cores (`JOBS=4` by default) and a two-pass encode sized to stay under GitHub's 100 MB limit.
+>
+> **Draft 6** (kept as it was): *The Hero With Infinite Faces*, 1080×1920, 5:54 → `final/hero_infinite_faces_v6_vertical.mp4`. Design: `draft6/DESIGN.md` · script: `draft6/narration.md` · scenes: `draft6/scenes.yaml` · settings: `draft6/config.yaml` · captions: `draft6/hero_infinite_faces_v6.srt` · credits: `draft6/collage_sources.md`. Run `./render.sh v6-voice`, `v6-align`, `v6-final`.
 >
 > **Earlier drafts (kept as they were):**
 > - **Draft 1** (below): *The Hero with a Thousand Faces*, 16:9 sticker-collage explainer, 3:27 → `final/hero_archetypes_1080p.mp4`.

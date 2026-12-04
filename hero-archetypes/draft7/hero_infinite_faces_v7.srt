@@ -1,0 +1,419 @@
+1
+00:00:03,350 --> 00:00:07,100
+People have told hero stories for as long as they have told stories.
+
+2
+00:00:07,681 --> 00:00:10,281
+One of the oldest, the Epic of Gilgamesh,
+
+3
+00:00:10,281 --> 00:00:13,391
+was written in Mesopotamia about four thousand years ago.
+
+4
+00:00:13,738 --> 00:00:14,798
+The Greeks had Achilles,
+
+5
+00:00:14,798 --> 00:00:17,748
+and medieval Europe had its chivalric romances.
+
+6
+00:00:18,344 --> 00:00:20,154
+Today we have epic fantasy,
+
+7
+00:00:20,464 --> 00:00:22,314
+science fiction that spans universes,
+
+8
+00:00:22,724 --> 00:00:26,454
+and video games that let us play the hero inside simulated worlds.
+
+9
+00:00:27,109 --> 00:00:30,979
+The Swiss psychiatrist Carl Jung called the hero an archetype:
+
+10
+00:00:31,109 --> 00:00:32,959
+a pattern that keeps reappearing.
+
+11
+00:00:33,346 --> 00:00:39,296
+In 1949, the American mythologist Joseph Campbell published The Hero with a Thousand Faces.
+
+12
+00:00:39,985 --> 00:00:41,715
+By “faces”, he meant people:
+
+13
+00:00:42,025 --> 00:00:45,315
+each hero is another instance of the same idealised figure.
+
+14
+00:00:45,790 --> 00:00:49,320
+In 1998, Nintendo released Ocarina of Time,
+
+15
+00:00:49,550 --> 00:00:51,900
+one of the highest-rated video games ever made.
+
+16
+00:00:52,309 --> 00:00:55,519
+In it, a boy named Link becomes the Hero of Time.
+
+17
+00:00:55,930 --> 00:00:58,340
+It is one game in The Legend of Zelda series,
+
+18
+00:00:58,590 --> 00:01:00,620
+which shows Campbell’s idea in miniature.
+
+19
+00:01:01,092 --> 00:01:03,802
+In each new era, a new Link appears:
+
+20
+00:01:04,212 --> 00:01:06,782
+another incarnation of the same heroic spirit.
+
+21
+00:01:07,278 --> 00:01:11,268
+Every hero story is a kind of map for facing new and unknown problems.
+
+22
+00:01:12,160 --> 00:01:14,370
+Campbell drew a map of those maps:
+
+23
+00:01:14,580 --> 00:01:16,020
+a journey of seventeen stages,
+
+24
+00:01:16,020 --> 00:01:17,870
+from departure to return.
+
+25
+00:01:19,119 --> 00:01:21,849
+But he was mapping myths, which are often symbolic.
+
+26
+00:01:22,400 --> 00:01:30,150
+And he added stages, like meeting a goddess or atoning with a father, that many stories, and most real lives, never include.
+
+27
+00:01:31,023 --> 00:01:36,493
+In Objective Knowledge, the philosopher Karl Popper described the pattern underneath far more simply.
+
+28
+00:01:36,915 --> 00:01:39,265
+A problem, a tentative theory,
+
+29
+00:01:39,575 --> 00:01:42,005
+the elimination of errors, and a new problem.
+
+30
+00:01:42,870 --> 00:01:46,040
+It fits heroes in stories and real people alike,
+
+31
+00:01:46,190 --> 00:01:48,000
+and it never ends where it began.
+
+32
+00:01:52,909 --> 00:01:55,119
+So why do we keep telling these stories?
+
+33
+00:01:56,015 --> 00:01:58,665
+Not for the particular way a monster was defeated.
+
+34
+00:01:59,182 --> 00:02:01,472
+We tell them for the values the hero holds,
+
+35
+00:02:01,542 --> 00:02:04,272
+which can be carried into any domain and any problem.
+
+36
+00:02:04,651 --> 00:02:10,141
+Take away the costumes, and heroes across cultures share a handful of these values and attitudes.
+
+37
+00:02:10,744 --> 00:02:13,494
+They notice problems that others have learned to live with.
+
+38
+00:02:13,925 --> 00:02:17,035
+They act despite fear, and keep going after failure.
+
+39
+00:02:17,555 --> 00:02:21,105
+They create new ideas instead of only repeating what they were taught.
+
+40
+00:02:21,578 --> 00:02:25,868
+They treat their own mistakes as information to correct, not as shame to hide.
+
+41
+00:02:26,261 --> 00:02:29,401
+They see evil as a problem too: something with causes,
+
+42
+00:02:29,401 --> 00:02:31,291
+which can be understood and stopped.
+
+43
+00:02:31,773 --> 00:02:32,793
+And they act for others,
+
+44
+00:02:32,793 --> 00:02:36,103
+often because they see that a problem rarely stays contained.
+
+45
+00:02:36,606 --> 00:02:38,646
+Left alone, it engulfs everyone,
+
+46
+00:02:38,646 --> 00:02:41,696
+and holds back progress and freedom for all.
+
+47
+00:02:42,047 --> 00:02:44,717
+Some problems spoil the wells we all drink from.
+
+48
+00:02:46,090 --> 00:02:49,660
+These are the attitudes that make open-ended problem-solving possible.
+
+49
+00:02:50,510 --> 00:02:54,460
+But why would cultures that never met keep inventing the same figure?
+
+50
+00:02:59,381 --> 00:03:02,591
+Biology offers a clue: convergent evolution.
+
+51
+00:03:03,464 --> 00:03:08,534
+Distantly related species that face the same problem often reach similar solutions.
+
+52
+00:03:09,112 --> 00:03:13,632
+Octopuses and humans last shared an ancestor more than half a billion years ago,
+
+53
+00:03:13,632 --> 00:03:16,222
+yet both evolved camera-like eyes.
+
+54
+00:03:16,770 --> 00:03:23,340
+Cultures converge too: writing was invented separately in Mesopotamia, China and Mesoamerica.
+
+55
+00:03:23,663 --> 00:03:26,753
+Hero stories are another example of cultural convergence.
+
+56
+00:03:27,402 --> 00:03:31,392
+Every culture tells of someone who faces a problem that plagues their society.
+
+57
+00:03:31,862 --> 00:03:35,012
+Others have tried and failed, or shrunk from the challenge.
+
+58
+00:03:35,559 --> 00:03:39,599
+The hero succeeds because of something the others lacked: a moral value,
+
+59
+00:03:39,599 --> 00:03:40,859
+or a place in the problem,
+
+60
+00:03:40,859 --> 00:03:42,609
+that suits them to solve it.
+
+61
+00:03:43,333 --> 00:03:47,863
+Stories often cast it as courage, wit, tenacity or ingenuity.
+
+62
+00:03:52,830 --> 00:03:54,600
+That is convergence in stories.
+
+63
+00:03:55,188 --> 00:03:57,778
+But there is a second convergence, in real people.
+
+64
+00:03:58,215 --> 00:03:59,945
+Across times and cultures,
+
+65
+00:04:00,535 --> 00:04:04,005
+individuals separately arrive at the same capacity to solve problems.
+
+66
+00:04:04,533 --> 00:04:07,813
+They do so even though most societies, throughout history,
+
+67
+00:04:07,813 --> 00:04:09,803
+have reliably held them back.
+
+68
+00:04:10,170 --> 00:04:13,200
+As Popper argued in Conjectures and Refutations,
+
+69
+00:04:13,730 --> 00:04:16,340
+knowledge grows by finding and correcting errors.
+
+70
+00:04:16,888 --> 00:04:19,048
+A hero does this reliably, in themselves,
+
+71
+00:04:19,048 --> 00:04:21,498
+and better than the culture around them.
+
+72
+00:04:21,814 --> 00:04:24,944
+That makes them a revolutionary force at the level of culture.
+
+73
+00:04:25,980 --> 00:04:30,730
+In Hayao Miyazaki’s 1984 film Nausicaä of the Valley of the Wind,
+
+74
+00:04:31,260 --> 00:04:33,510
+everyone fears a spreading toxic jungle.
+
+75
+00:04:33,922 --> 00:04:37,012
+Nausicaä refuses the dogma, studies the jungle,
+
+76
+00:04:37,222 --> 00:04:39,692
+and finds that it is cleaning the poisoned soil.
+
+77
+00:04:40,336 --> 00:04:43,306
+What everyone feared was a problem that could be understood.
+
+78
+00:04:48,188 --> 00:04:51,258
+The physicist David Deutsch turns this into a principle.
+
+79
+00:04:51,809 --> 00:04:53,239
+In The Beginning of Infinity,
+
+80
+00:04:53,489 --> 00:04:55,369
+he argues that problems are soluble,
+
+81
+00:04:55,369 --> 00:04:56,999
+given the right knowledge.
+
+82
+00:04:57,528 --> 00:05:00,288
+He goes further: every evil, in his view,
+
+83
+00:05:00,288 --> 00:05:02,058
+comes from a lack of knowledge.
+
+84
+00:05:02,616 --> 00:05:06,246
+So a hero treats all problems alike: a monster,
+
+85
+00:05:06,456 --> 00:05:09,406
+a famine and a disease are all things to understand.
+
+86
+00:05:10,093 --> 00:05:11,483
+That is the hero’s reach.
+
+87
+00:05:12,436 --> 00:05:17,326
+It is why a single error-correcting mind can overturn an entire culture’s limits.
+
+88
+00:05:22,332 --> 00:05:24,562
+Because stories are maps of such people,
+
+89
+00:05:24,872 --> 00:05:27,902
+the hero is often rediscovered, and often improved.
+
+90
+00:05:28,394 --> 00:05:30,304
+Stories describe their heroes,
+
+91
+00:05:30,634 --> 00:05:32,824
+try to explain what made them succeed,
+
+92
+00:05:32,994 --> 00:05:34,444
+and criticise where they failed.
+
+93
+00:05:34,910 --> 00:05:36,680
+Gilgamesh was a great warrior,
+
+94
+00:05:36,810 --> 00:05:39,780
+but his epic opens with him oppressing his own city.
+
+95
+00:05:40,202 --> 00:05:43,552
+In Homer’s Iliad, Achilles is the greatest fighter at Troy,
+
+96
+00:05:43,842 --> 00:05:46,712
+yet his pride keeps him from battle while his friends die.
+
+97
+00:05:47,140 --> 00:05:52,990
+Many past heroes were heroic in one domain and bound by their culture’s blind spots in others.
+
+98
+00:05:53,559 --> 00:05:56,649
+Later stories keep what worked and correct what did not.
+
+99
+00:05:57,104 --> 00:06:00,834
+Telling better stories about heroes is a form of error-correction too.
+
+100
+00:06:05,639 --> 00:06:07,429
+Campbell counted a thousand faces.
+
+101
+00:06:08,029 --> 00:06:11,139
+For most of history, this kind of person was rare,
+
+102
+00:06:11,789 --> 00:06:14,839
+reliably held back by static cultures that feared disruption.
+
+103
+00:06:15,916 --> 00:06:20,966
+But if a hero is anyone who corrects their own errors and treats every problem as soluble,
+
+104
+00:06:21,336 --> 00:06:22,846
+that force has no limit.
+
+105
+00:06:24,373 --> 00:06:26,123
+The hero has infinite faces.

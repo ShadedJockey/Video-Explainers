@@ -50,6 +50,15 @@
 #   ./render.sh v6-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v6_vertical.mp4
 #   ./render.sh v6-still [--safe] s4.6~studies   single frames (seconds or refs) → draft6/build/still_*.png
 #   ./render.sh v6-docs      regenerate draft6/collage_sources.md
+#
+#   Draft 7 — smoother script, whole sentences on screen, soft chapter changes (plan: draft7/PLAN.md, prompt: draft7/PROMPT.md)
+#   ./render.sh v7-voice     narration in your cloned voice (reuses draft 6 takes for unchanged lines) → draft7/build/vo.wav, …
+#   ./render.sh v7-align     word timings for on-screen sync → draft7/build/words.json (run after v7-voice)
+#   ./render.sh v7-sound     score snapped to the chapter cards + Aurora Bloom → draft7/build/sound_bed.wav, transitions.wav
+#   ./render.sh v7-preview   540×960 preview → draft7/build/preview_540x960.mp4
+#   ./render.sh v7-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v7_vertical.mp4
+#   ./render.sh v7-still [--safe] s4.9~studies   single frames (seconds or refs) → draft7/build/still_*.png
+#   ./render.sh v7-docs      regenerate draft7/collage_sources.md
 set -euo pipefail
 cd "$(dirname "$0")"
 PY=.venv/bin/python
@@ -117,6 +126,13 @@ case "${1:-preview}" in
   v6-final)   $PY tools/render_v6.py final ;;
   v6-still)   $PY tools/render_v6.py still "${@:2}" ;;
   v6-docs)    $PY tools/v6_docs.py ;;
+  v7-voice)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v7_voice.py ;;
+  v7-align)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v7_align.py ;;
+  v7-sound)   $PY tools/make_sound_v7.py "${@:2}" ;;
+  v7-preview) $PY tools/render_v7.py preview ;;
+  v7-final)   $PY tools/render_v7.py final ;;
+  v7-still)   $PY tools/render_v7.py still "${@:2}" ;;
+  v7-docs)    $PY tools/v7_docs.py ;;
   all)      $PY tools/make_cutouts.py && $PY tools/make_voiceover.py && $PY tools/make_docs.py && $PY tools/render.py final ;;
-  *) sed -n '2,52p' "$0"; exit 1 ;;
+  *) sed -n '2,61p' "$0"; exit 1 ;;
 esac

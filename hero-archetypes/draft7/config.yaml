@@ -1,0 +1,102 @@
+# Draft 7 (smoother script, whole-sentence text, Title Case, soft chapter changes; your cloned voice): "The Hero With Infinite Faces" (1080×1920).
+# Script: draft7/narration.md · plan: draft7/PLAN.md · prompt: draft7/PROMPT.md
+#   ./render.sh v7-voice (your cloned voice) → draft7/build/vo.wav
+#   ./render.sh v7-align → draft7/build/words.json · v7-preview · v7-final
+
+output:
+  final:   {width: 1080, height: 1920, fps: 30, crf: 23, preset: slow,     file: final/hero_infinite_faces_v7_vertical.mp4, target_mb: 92}
+  preview: {width: 540,  height: 960,  fps: 15, crf: 28, preset: veryfast, file: draft7/build/preview_540x960.mp4}
+
+series_name: ""                   # ← set your channel name here (leave "" to hide)
+
+voice:
+  engine: qwen_clone              # Qwen3-TTS Base (Apache 2.0) cloning your voice; run from .tts/qwen
+  clone_ref_audio: assets/private/voice_ref.wav    # your reference clip (git-ignored; never committed)
+  clone_ref_text: assets/private/voice_ref.txt     # what is said in it
+  seed: 7                         # takes are sampled; the seed keeps them repeatable
+  max_takes: 3                    # a line is re-generated if the speech check finds wrong words
+  pocket_voice: anna              # used when engine: pocket
+  lead_in: 3.4                    # opening title
+  gap_between_lines: 0.38         # plus the 0.15 s of air after every line
+  line_fade_s: 0.04               # gentle fade at the end of every line
+  line_air_s: 0.15                # silence kept after every line, so no ending sounds clipped
+  gap_between_sections: 4.8       # room for the soft chapter card (hold, dissolve, card, dissolve)
+  tail: 9.0                       # closing title + further reading (about 3.5 s of reading list)
+  pause_after:                    # extra silence after lines that should land (matched on the start of the line)
+    "Every hero story is a kind of map": 0.3
+    "Campbell drew a map of those maps": 0.8
+    "And he added stages": 0.5
+    "A problem, a tentative theory": 0.5
+    "So why do we keep telling": 0.25
+    "Some problems spoil the wells": 0.9
+    "These are the attitudes": 0.4
+    "Biology offers a clue": 0.3
+    "The hero succeeds because": 0.3
+    "That makes them a": 0.6
+    "Nausicaä refuses the dogma": 0.2
+    "So a hero treats all problems alike": 0.2
+    "That is the hero's": 0.4
+    "For most of history": 0.5
+    "But if a hero is anyone": 1.0
+  pronunciations:
+    "Nausicaä": "Nowsika"
+    "Deutsch": "Doytch"
+    "Mesoamerica": "Meso-America"
+    "error-correction": "error correction"
+
+music:
+  file: assets/music.mp3
+  level_db: -20                   # score level before ducking (tools/make_sound_v7.py)
+  duck_db: 6
+  envelope: {1: 0.45, 2: 0.5, 3: 0.6, 4: 0.68, 5: 0.8, 6: 0.72, 7: 0.95}
+transition:                       # sound on every section break (options and generator: tools/cosmic_sfx.py)
+  sound: 5_aurora_bloom           # chosen from the listening page; 1_starfield_shimmer … 6_stardust_cascade
+  level_db: -12                   # relative to the voice before the final loudness pass
+loudness: {integrated_lufs: -15, true_peak_db: -1.5, sample_rate: 48000}
+
+layout:                           # px at 1080×1920; TikTok covers top 220, bottom 480, right 140
+  safe_top: 220
+  header_y: [230, 290]
+  text_y: [300, 740]
+  text_x: [60, 940]
+  max_strips: 4
+  stage: [780, 1430]
+  safe_bottom: 1440
+  safe_right: 140
+  header_fade_px: 26
+
+fonts:
+  body:         assets/fonts/EBGaramond-Variable.ttf
+  body_italic:  assets/fonts/EBGaramond-Italic-Variable.ttf
+  title:        assets/fonts/InstrumentSerif-Regular.ttf
+  title_italic: assets/fonts/InstrumentSerif-Italic.ttf
+
+colors:
+  strip: "#f5f5f5"                # stark pure white
+  ink: "#090909"                  # obsidian black
+  label_bg: "#090909"             # hard black stamp
+  label_ink: "#f5f5f5"            # stark white text
+  accent: "#d9381e"               # crimson/ember scorch for key thesis hits
+  background: "#090909"
+
+text: {size_px: 48, strip_h_em: 1.38, gap_px: 6, para_gap_px: 14, pad_x_px: 24}
+
+motion: {piece_slide_s: [0.10, 0.22], scroll_s: 0.22, section_change_s: 0.28, rotation_deg: 0.0}
+
+collage:                          # crushed-black monochrome background
+  seed: 41
+  size_px: [320, 680]
+  interval_s: 0.65
+  dim: 0.30
+  pools: [draft3/collage_credits.json, draft2/collage_credits.json]
+  exclude: [draft3/collage_exclude.txt, draft2/collage_exclude.txt, draft4/collage_exclude.txt]
+  exclude_ids: [aic_11, aic_862, cma_95259]   # over 90% black after the grade: they read as holes in the wall
+  drop_themes: [esoteric, scripture, cosmos, stars, labyrinth, emblem, infinity, wisdom, k, guts, chief, shadow, stark, prologue, fire, cycle]
+  section_themes:
+    1: [faces, portrait, costume, map, gilgamesh, mythmaker, ruins]
+    2: [faces, portrait, hands, tradition]
+    3: [eyes, haeckel, microscope, library]
+    4: [nausicaa, haeckel, soil, microscope, rational]
+    5: [dragon, explain, rational, frontier, library]
+    6: [ruins, walls, tradition, mythmaker, gilgamesh]
+    7: [faces, portrait, frontier, infinite]
