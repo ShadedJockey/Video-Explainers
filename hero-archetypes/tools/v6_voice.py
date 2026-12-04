@@ -153,6 +153,10 @@ def main():
             rec["lines"].append({"index": li + 1, "text": ln["text"], "start": round(t, 3), "end": round(t + d, 3)})
             pieces.append(("audio", x))
             t += d
+            extra = next((v for k, v in (V.get("pause_after") or {}).items() if plain(ln["text"]).startswith(k)), 0)
+            if extra and li < len(s["lines"]) - 1:
+                pieces.append(("gap", extra))
+                t += extra
             flag = " ⚠" if info["wer"] > 0.1 else ""
             report.append(f"| {s['id']}.{li + 1} | {info['takes']} | {info['wer']:.2f}{flag} | {info['heard'][:110]} |")
             print(f"  {s['id']}.{li + 1:<2} takes {info['takes']}  wer {info['wer']:.2f}{flag}", flush=True)

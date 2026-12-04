@@ -93,15 +93,15 @@ Your edited script with the themes from `THEMES_SYNTHESIS.md` worked in. One sen
 
 
 **What changed from your edit**
-- **Ocarina of Time:** your note asked to say it is the highest-rated game of all time. That was true for 28 years (the only game with a 99 on Metacritic), but *Grand Theft Auto VI* tied it at 99 on 19 November 2026, and Metacritic's undisclosed weighting reportedly ranks GTA VI first. The line now says "for twenty-eight years the highest-rated video game ever made", which stays true. Alternatives: "still tied for the highest score any game has received", or "the first game ever to score 99 on Metacritic".
+- **Ocarina of Time:** your note asked to say it is the highest-rated game of all time. That was true for 28 years (the only game with a 99 on Metacritic), but *Grand Theft Auto VI* tied it at 99 on 19 November 2026, and Metacritic's undisclosed weighting reportedly ranks GTA VI first. The line says "one of the highest-rated video games ever made", which stays true (the "twenty-eight years" phrase was removed in round 2).
 - **The Hero of Time:** that title belongs to the Link of *Ocarina of Time* (and *Majora's Mask*); other Links are the Hero of Winds, the Hero of Twilight and so on. So the line now says each era has a different Link, and *Ocarina of Time*'s is called the Hero of Time.
 - **Popper's book:** filled in as *Objective Knowledge* (1972), where the schema P₁ → TT → EE → P₂ appears (in the essay "Of Clouds and Clocks"). Section 4 now cites *Conjectures and Refutations* (1963) for "knowledge grows by finding and correcting errors", so Popper is introduced once, in section 1.
 - **Campbell:** section 1 now says he was mapping myths, which are often symbolic, and that he added stages many stories and most real lives never include (from the themes synthesis).
 - **Section 2:** rewritten as attitudes rather than virtues, each tied to open-ended problem-solving: noticing problems, acting despite fear and failure, creativity, treating mistakes as information, treating evil as a problem with causes, acting for others.
 - **Section 5:** adds Deutsch's principle of optimism (every evil comes from a lack of knowledge), which links the attitude to evil in section 2 to reach.
-- **Section 6:** adds your note that stories describe, explain and criticise their heroes; the *Iliad*'s first line is the example.
+- **Section 6:** adds your note that stories describe, explain and criticise their heroes (the *Iliad*'s first-line example was removed in round 2).
 
-**Length:** 879 words; 5:30 in your cloned voice (round 2). For three minutes it would need to lose about 380 words.
+**Length:** 879 words; 5:30 of speech in your cloned voice, 5:54 as finished (title, chapter cards, pauses and closing). For three minutes it would need to lose about 380 words.
 
 ## References (book sources for each idea)
 

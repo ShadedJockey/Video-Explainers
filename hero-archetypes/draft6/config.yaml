@@ -3,7 +3,7 @@
 #   ./render.sh v6-voice (your cloned voice) → draft6/build/vo.wav
 
 output:
-  final:   {width: 1080, height: 1920, fps: 30, crf: 23, preset: slow,     file: final/hero_infinite_faces_v6_vertical.mp4}
+  final:   {width: 1080, height: 1920, fps: 30, crf: 23, preset: slow,     file: final/hero_infinite_faces_v6_vertical.mp4, target_mb: 92}
   preview: {width: 540,  height: 960,  fps: 15, crf: 28, preset: veryfast, file: draft6/build/preview_540x960.mp4}
 
 series_name: ""                   # ← set your channel name here (leave "" to hide)
@@ -15,10 +15,19 @@ voice:
   seed: 7                         # takes are sampled; the seed keeps them repeatable
   max_takes: 3                    # a line is re-generated if the speech check finds wrong words
   pocket_voice: anna              # used when engine: pocket
-  lead_in: 2.4
-  gap_between_lines: 0.36
-  gap_between_sections: 0.85
-  tail: 3.6
+  lead_in: 3.4                    # opening title
+  gap_between_lines: 0.45
+  gap_between_sections: 2.6       # room for the chapter card between chapters
+  tail: 8.0                       # closing title + further reading
+  pause_after:                    # extra silence after lines that should land (matched on the start of the line)
+    "It fits heroes in stories": 0.9
+    "Some problems spoil the wells": 0.9
+    "These are the attitudes": 0.4
+    "The hero succeeds because": 0.3
+    "A hero does this reliably": 0.6
+    "That is the hero's": 0.8
+    "Telling better stories": 0.6
+    "For most of history": 0.5
   pronunciations:
     "Nausicaä": "Nowsika"
     "Deutsch": "Doytch"
@@ -26,13 +35,13 @@ voice:
 
 music:
   file: assets/music.mp3
-  level_db: -22                   # respected by tools/make_sound_v5.py
+  level_db: -20                   # score level before ducking (tools/make_sound_v6.py)
   duck_db: 6
-  envelope: {1: 0.4, 2: 0.5, 3: 0.65, 4: 0.65, 5: 0.85, 6: 0.7, 7: 1.0}
+  envelope: {1: 0.45, 2: 0.5, 3: 0.6, 4: 0.68, 5: 0.8, 6: 0.72, 7: 0.95}
 transition:                       # sound on every section break (options and generator: tools/cosmic_sfx.py)
   sound: 5_aurora_bloom           # chosen from the listening page; 1_starfield_shimmer … 6_stardust_cascade
   level_db: -12                   # relative to the voice before the final loudness pass
-loudness: {integrated_lufs: -15, true_peak_db: -1.2, sample_rate: 48000}
+loudness: {integrated_lufs: -15, true_peak_db: -1.5, sample_rate: 48000}
 
 layout:                           # px at 1080×1920; TikTok covers top 220, bottom 480, right 140
   safe_top: 220

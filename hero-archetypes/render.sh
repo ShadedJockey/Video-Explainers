@@ -40,8 +40,16 @@
 #   Draft 5 — Gemini's "Stark Epic" handoff (draft5/HANDOFF_FROM_GEMINI.md), same pipeline as draft 4
 #   ./render.sh v5-voice · v5-preview · v5-final · v5-still [--safe] s4.1@0.7 · v5-docs
 #
-#   Draft 6 — your edit + themes, narrated in your cloned voice (Qwen3-TTS; reference in assets/private/, git-ignored)
-#   ./render.sh v6-setup   Qwen3-TTS venv → .tts/qwen        ./render.sh v6-voice   → draft6/build/vo.wav + voice_report.md
+#   Draft 6 — the finished film, narrated in your cloned voice (Qwen3-TTS; reference in assets/private/, git-ignored)
+#   ./render.sh v6-setup     Qwen3-TTS venv → .tts/qwen
+#   ./render.sh v6-voice     narration in your cloned voice → draft6/build/vo.wav, timing.json, voice_report.md, draft6/*.srt
+#   ./render.sh v6-align     word timings for on-screen sync → draft6/build/words.json (run after v6-voice)
+#   ./render.sh v6-harvest   download the draft 6 pictures → assets/v6/ + draft6/asset_credits.json
+#   ./render.sh v6-sound     score + Aurora Bloom track → draft6/build/sound_bed.wav, transitions.wav (preview/final also do this)
+#   ./render.sh v6-preview   540×960 preview → draft6/build/preview_540x960.mp4
+#   ./render.sh v6-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v6_vertical.mp4
+#   ./render.sh v6-still [--safe] s4.6~studies   single frames (seconds or refs) → draft6/build/still_*.png
+#   ./render.sh v6-docs      regenerate draft6/collage_sources.md
 set -euo pipefail
 cd "$(dirname "$0")"
 PY=.venv/bin/python
@@ -102,6 +110,13 @@ case "${1:-preview}" in
   v6-setup)   uv venv -q -p 3.12 .tts/qwen && VIRTUAL_ENV=$PWD/.tts/qwen uv pip install -q qwen-tts soundfile pyyaml faster-whisper jiwer librosa \
                 --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match ;;
   v6-voice)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v6_voice.py ;;
+  v6-align)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v6_align.py ;;
+  v6-harvest) $PY tools/harvest_v6.py ;;
+  v6-sound)   $PY tools/make_sound_v6.py "${@:2}" ;;
+  v6-preview) $PY tools/render_v6.py preview ;;
+  v6-final)   $PY tools/render_v6.py final ;;
+  v6-still)   $PY tools/render_v6.py still "${@:2}" ;;
+  v6-docs)    $PY tools/v6_docs.py ;;
   all)      $PY tools/make_cutouts.py && $PY tools/make_voiceover.py && $PY tools/make_docs.py && $PY tools/render.py final ;;
-  *) sed -n '2,49p' "$0"; exit 1 ;;
+  *) sed -n '2,52p' "$0"; exit 1 ;;
 esac

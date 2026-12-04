@@ -17,3 +17,10 @@ draft5/sfx/
 draft5/build/
 assets/private/
 draft6/build/
+# draft 6 candidates not used on screen (re-downloaded by tools/harvest_v6.py if needed)
+assets/v6/perseus.jpg
+assets/v6/nitta_shiro.jpg
+assets/v6/avicenna.jpg
+assets/v6/hippocrates.jpg
+assets/v6/pump_water.jpg
+assets/v6/pump_1791.jpg

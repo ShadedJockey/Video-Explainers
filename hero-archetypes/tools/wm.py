@@ -25,7 +25,7 @@ def get(url, params=None, stream=False, min_gap=1.2, tries=8):
             continue
         if r.status_code == 429 or r.status_code >= 500:
             ra = r.headers.get("retry-after")
-            time.sleep(float(ra) + 1 if ra and ra.isdigit() else 5 * (attempt + 1))
+            time.sleep(min(30.0, float(ra) + 1) if ra and ra.isdigit() else 5 * (attempt + 1))   # never sleep for long
             continue
         r.raise_for_status()
         return r

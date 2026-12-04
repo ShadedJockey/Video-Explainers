@@ -1,6 +1,20 @@
 # Hero Archetypes: collage explainer
 
-> **Five drafts live here.**
+> **Draft 6 is the finished film.** *The Hero With Infinite Faces*, 1080×1920, 30 fps, 5:54, narrated in the author's own cloned voice → `final/hero_infinite_faces_v6_vertical.mp4`. A title, seven chapters (each opened by a chapter card and the Aurora Bloom), a closing title and further reading; an original generated score; every person and work labelled; TikTok-safe layout.
+> Design: `draft6/DESIGN.md` · script: `draft6/narration.md` · what appears on each line: `draft6/scenes.yaml` · settings: `draft6/config.yaml` · captions: `draft6/hero_infinite_faces_v6.srt` · image credits: `draft6/collage_sources.md` · sources for on-screen facts: `sources.md` (H1–H22) · ideas: `THEMES_SYNTHESIS.md`.
+>
+> | To change (draft 6) | Edit | Then run |
+> |---|---|---|
+> | Narration wording | `draft6/narration.md` | `./render.sh v6-voice`, `./render.sh v6-align`, then `v6-final` |
+> | Pauses after particular lines, pronunciations | `pause_after:` / `pronunciations:` in `draft6/config.yaml` | `./render.sh v6-voice`, `v6-align`, `v6-final` |
+> | Which picture, label, chip or diagram step appears, and on which word | `draft6/scenes.yaml` (refs like `s4.6~studies`, `s1.3e`, `s2.1+0.4`) | `./render.sh v6-still --safe s4.6~studies`, then `v6-final` |
+> | Score level, ducking, chapter-card sound | `music:` / `transition:` in `draft6/config.yaml` | `./render.sh v6-final` |
+> | A music file instead of the generated score | put it at the path in `music: file:` (`draft6/config.yaml`) | `./render.sh v6-final` |
+> | Series name | `series_name:` in `draft6/config.yaml` (blank) | `./render.sh v6-final` |
+>
+> The voice reference recording stays in `assets/private/` (git-ignored, never committed). The final render uses all CPU cores (`JOBS=4` by default) and a two-pass encode sized to stay under GitHub's 100 MB limit.
+>
+> **Earlier drafts (kept as they were):**
 > - **Draft 1** (below): *The Hero with a Thousand Faces*, 16:9 sticker-collage explainer, 3:27 → `final/hero_archetypes_1080p.mp4`.
 > - **Draft 2**: *The Hero With Infinite Faces*, vertical 9:16, text-led esoteric archival collage, about 7:30 → `final/hero_infinite_faces_vertical.mp4`. Script: `draft2/narration.md` · settings: `draft2/config.yaml` · style: `style/collage_style_prompt.md` · storyboard: `draft2/storyboard.md`.
 >

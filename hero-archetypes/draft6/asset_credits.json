@@ -1,0 +1,134 @@
+{
+ "snow_map": {
+  "title": "John Snow's map of cholera deaths around the Broad Street pump (1854)",
+  "licence": "Public Domain Mark (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/uxgfjt62",
+  "local": "assets/v6/snow_map.jpg"
+ },
+ "pump_water": {
+  "title": "Water from the pump in Broad Street, Golden Square, London",
+  "licence": "Attribution 4.0 International (CC BY 4.0) (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/r62e8ty8",
+  "local": "assets/v6/pump_water.jpg"
+ },
+ "pump_1791": {
+  "title": "A water pump near Bishopsgate Street, etching, 1791",
+  "licence": "Public Domain Mark (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/jvtf72bj",
+  "local": "assets/v6/pump_1791.jpg"
+ },
+ "monster_soup": {
+  "title": "Monster Soup: a drop of Thames water under the microscope (William Heath, 1828)",
+  "licence": "Public Domain Mark (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/saezcmsj",
+  "local": "assets/v6/monster_soup.jpg"
+ },
+ "marie_curie": {
+  "title": "Marie Curie, photograph",
+  "licence": "Public Domain Mark (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/x5b7e7v7",
+  "local": "assets/v6/marie_curie.jpg"
+ },
+ "galileo": {
+  "title": "Galileo Galilei, after the portrait by J. Sustermans",
+  "licence": "Attribution 4.0 International (CC BY 4.0) (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/md9stbzq",
+  "local": "assets/v6/galileo.jpg"
+ },
+ "avicenna": {
+  "title": "Avicenna (Ibn Sina), detail from a manuscript of the Canon of Medicine",
+  "licence": "Attribution 4.0 International (CC BY 4.0) (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/m5ycqw5w",
+  "local": "assets/v6/avicenna.jpg"
+ },
+ "hippocrates": {
+  "title": "Hippocrates, line engraving",
+  "licence": "Attribution 4.0 International (CC BY 4.0) (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/yxhaybd8",
+  "local": "assets/v6/hippocrates.jpg"
+ },
+ "knight_manesse": {
+  "title": "Hartmann von Aue as a knight, Codex Manesse (Zurich, c. 1305–1315)",
+  "file": "File:Codex Manesse Hartmann von Aue.jpg",
+  "licence": "Public domain",
+  "artist": "Meister des Codex Manesse",
+  "date": "between 1305 and 1315date QS:P,+1350-00-00T00:00:00Z/7,P1319",
+  "page": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Hartmann_von_Aue.jpg",
+  "local": "assets/v6/knight_manesse.jpg"
+ },
+ "zhang_heng": {
+  "title": "Replica of Zhang Heng's seismoscope (China, 132 CE)",
+  "file": "File:EastHanSeismograph.JPG",
+  "licence": "CC BY-SA 3.0",
+  "artist": "en:user: Kowloonese",
+  "date": "2004-07",
+  "page": "https://commons.wikimedia.org/wiki/File:EastHanSeismograph.JPG",
+  "local": "assets/v6/zhang_heng.jpg"
+ },
+ "hevelius": {
+  "title": "Frontispiece of Hevelius, Selenographia (1647): Ibn al-Haytham and Galileo",
+  "file": "File:Hevelius Selenographia frontispiece.png",
+  "licence": "Public domain",
+  "artist": "file: myself; artwork drawn by Adolph Boÿ, engraved by Jeremias Falck",
+  "date": "1647",
+  "page": "https://commons.wikimedia.org/wiki/File:Hevelius_Selenographia_frontispiece.png",
+  "local": "assets/v6/hevelius.jpg"
+ },
+ "john_snow": {
+  "title": "John Snow, photograph, 1856",
+  "file": "File:John Snow.jpg",
+  "licence": "Public domain",
+  "artist": "",
+  "date": "Autotype 1856, published in 1887",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Snow.jpg",
+  "local": "assets/v6/john_snow.jpg"
+ },
+ "moon_melies": {
+  "title": "Georges Méliès, drawing for A Trip to the Moon (1902)",
+  "file": "File:Le voyage dans la lune drawing.jpg",
+  "licence": "Public domain",
+  "artist": "Georges Méliès",
+  "date": "1902",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_voyage_dans_la_lune_drawing.jpg",
+  "local": "assets/v6/moon_melies.jpg"
+ },
+ "alhazen": {
+  "title": "Ibn al-Haytham (Alhazen), detail of the frontispiece of Hevelius, Selenographia (1647)",
+  "file": "File:Hevelius Selenographia frontispiece.png",
+  "licence": "Public domain",
+  "artist": "file: myself; artwork drawn by Adolph Boÿ, engraved by Jeremias Falck",
+  "date": "1647",
+  "page": "https://commons.wikimedia.org/wiki/File:Hevelius_Selenographia_frontispiece.png",
+  "local": "assets/v6/alhazen.jpg"
+ },
+ "bahram_dragon": {
+  "title": "Bahram Gur slays a dragon, from a Shahnama (Book of Kings) of Firdausi",
+  "licence": "CC0 (Cleveland Museum of Art)",
+  "page": "https://clevelandart.org/art/1943.658.b",
+  "local": "assets/v6/bahram_dragon.jpg"
+ },
+ "perseus": {
+  "title": "Perseus rescuing Andromeda from a sea-monster, engraving by L. Cars after F. Lemoine, 1728",
+  "licence": "Public Domain Mark (Wellcome Collection)",
+  "page": "https://wellcomecollection.org/works/pkkcmxkb",
+  "local": "assets/v6/perseus.jpg"
+ },
+ "earth_spider": {
+  "title": "The Earth Spider Slain by the Brave Samurai Watanabe no Tsuna, woodblock print, Japan, c. 1800–1810",
+  "licence": "Public domain (Art Institute of Chicago)",
+  "page": "https://www.artic.edu/artworks/197085",
+  "local": "assets/v6/earth_spider.jpg"
+ },
+ "nitta_shiro": {
+  "title": "Utagawa Kuniyoshi, Nitta Shirō, from Heroes for the Twelve Animals of the Zodiac, woodblock print, Japan",
+  "licence": "Public domain (Art Institute of Chicago)",
+  "page": "https://www.artic.edu/artworks/11229",
+  "local": "assets/v6/nitta_shiro.jpg"
+ },
+ "bahram_dragon_crop": {
+  "title": "Bahram Gur slays a dragon, from a Shahnama (Book of Kings) of Firdausi (painted panel)",
+  "licence": "CC0 (Cleveland Museum of Art)",
+  "page": "https://clevelandart.org/art/1943.658.b",
+  "local": "assets/v6/bahram_dragon_crop.jpg"
+ }
+}
