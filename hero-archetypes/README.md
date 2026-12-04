@@ -1,5 +1,16 @@
 # Hero Archetypes: collage explainer
 
+> **Draft 8 (three-minute cut, in review).** *The Hero With Infinite Faces*, 1080×1920, about 3:05, re-narrated in the author's cloned voice with slightly more lyrical prose. 55 new hero pictures, each shown once, in thirteen different layouts (pinboard, split, lineup, timeline, spotlight, aperture, slats, map pins, triptych, salon, reveal, full bleed, redraw). Campbell's supernatural stages are now “in the myths, not in our lives”. The 540×960 preview is at `draft8/build/preview_540x960.mp4`; the 1080p final waits for approval.
+> Plan, with the eight notes and what was done about each: `draft8/PLAN.md` · layouts: `draft8/DESIGN.md` · script: `draft8/narration.md` · scenes: `draft8/scenes.yaml` · settings: `draft8/config.yaml` · image credits: `draft8/collage_sources.md` (and `assets/v8/credits.json`).
+>
+> | To change (draft 8) | Edit | Then run |
+> |---|---|---|
+> | Narration wording | `draft8/narration.md` | `./render.sh v8-voice`, `./render.sh v8-align`, then `v8-preview` |
+> | Which hero, label or chip appears, on which word, in which layout | `draft8/scenes.yaml` (`kind:` is the layout; refs like `s3.3~themselves`) | `./render.sh v8-still --safe s3.3@0.6` |
+> | How a layout moves | `tools/v8_layouts.py` (one method per layout) | `./render.sh v8-still …` |
+> | Download or add hero pictures | `PICKS` in `tools/harvest_v8.py` (crops and licences recorded) | `./render.sh v8-images` |
+> | Chapter-card timing | `cards:` in `draft8/config.yaml` | `./render.sh v8-sound`, `v8-preview` |
+>
 > **Draft 7 is the finished film.** *The Hero With Infinite Faces*, 1080×1920, 30 fps, about 6:35, narrated in the author's own cloned voice → `final/hero_infinite_faces_v7_vertical.mp4`. Rebuilt from draft 6 after the author's notes: a smoother script with spoken bridges between chapters, one whole sentence on screen at a time (balanced lines, never cut off), typographic quotation marks and italic titles, Title Case chapter titles, one example of biological convergence (the camera eye), and soft chapter changes (hold, dissolve into a dimmed background, card, dissolve) with a score that marks each chapter.
 > Design: `draft7/DESIGN.md` · findings, plan and checklist: `draft7/PLAN.md` · the prompt that drove the rebuild: `draft7/PROMPT.md` · script: `draft7/narration.md` · what appears on each line: `draft7/scenes.yaml` · settings: `draft7/config.yaml` · captions: `draft7/hero_infinite_faces_v7.srt` · image credits: `draft7/collage_sources.md` · sources for on-screen facts: `sources.md` (H1–H25) · ideas: `THEMES_SYNTHESIS.md`.
 >
