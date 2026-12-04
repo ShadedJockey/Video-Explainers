@@ -66,6 +66,12 @@
 #   ./render.sh v8-preview   540×960 preview → draft8/build/preview_540x960.mp4
 #   ./render.sh v8-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v8_vertical.mp4
 #   ./render.sh v8-still [--safe] s2.4~fear   single frames (seconds or refs) → draft8/build/still_*.png
+#   ./render.sh v9-voice     draft 9 narration in your cloned voice (unchanged lines reuse draft 8 takes) → draft9/build/vo.wav
+#   ./render.sh v9-align     word timings → draft9/build/words.json (run after v9-voice)
+#   ./render.sh v9-sound     score snapped to the chapter cards → draft9/build/sound_bed.wav, transitions.wav
+#   ./render.sh v9-preview   540×960 preview → draft9/build/preview_540x960.mp4
+#   ./render.sh v9-final     1080×1920, two-pass, under 100 MB → final/hero_infinite_faces_v9_vertical.mp4
+#   ./render.sh v9-still [--safe] s2.6~octopus   single frames → draft9/build/still_*.png
 set -euo pipefail
 cd "$(dirname "$0")"
 PY=.venv/bin/python
@@ -147,6 +153,12 @@ case "${1:-preview}" in
   v8-preview) $PY tools/render_v8.py preview ;;
   v8-final)   $PY tools/render_v8.py final ;;
   v8-still)   $PY tools/render_v8.py still "${@:2}" ;;
+  v9-voice)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v9_voice.py ;;
+  v9-align)   HF_HUB_DISABLE_XET=1 .tts/qwen/bin/python tools/v9_align.py ;;
+  v9-sound)   $PY tools/make_sound_v9.py "${@:2}" ;;
+  v9-preview) $PY tools/render_v9.py preview ;;
+  v9-final)   $PY tools/render_v9.py final ;;
+  v9-still)   $PY tools/render_v9.py still "${@:2}" ;;
   all)      $PY tools/make_cutouts.py && $PY tools/make_voiceover.py && $PY tools/make_docs.py && $PY tools/render.py final ;;
   *) sed -n '2,61p' "$0"; exit 1 ;;
 esac

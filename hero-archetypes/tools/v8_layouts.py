@@ -9,7 +9,7 @@ Every foreground hero picture in draft 8 is new and appears once, and the layout
   aperture   a portrait opened through a widening circle and kept in a crimson ring; label and chips beside it
   mappins    an old world map; small portraits drop onto the places their stories come from
   triptych   three tall panels that open like shutters, one after another
-  salon      a gallery wall of frames of different sizes, hung one by one
+  salon      a gallery wall of frames of different sizes, hung one by one; it can dim on a word and light up again
   redraw     one hero redrawn across the centuries: each version slides in over the last, which steps back
   lineup     full-length figures emerging from the dark side by side on a crimson baseline; the row recentres as each joins
   reveal     the camera starts close on a face that fills the stage, then pulls back to the whole portrait beside its label
@@ -439,13 +439,13 @@ class Layouts:
         if lab is not None:
             k = ease_out((t - (x_it["t"] + 0.4)) / 0.45, 3)
             ka, _, _ = self.life(t, x_it["t"] + 0.4, it["t1"], din=0.35)
-            lx = (cx - R - 40 * S - lab.width) if right else tx
+            lx = max(self.sx0, cx - R - 40 * S - lab.width) if right else tx
             self.paste(frame, lab, lx + (1 - k) * 30 * S * (1 if right else -1), ty, ka)
             ty += lab.height + 24 * S
         for c in it.get("chips", []):
             ka, kui, _ = self.life(t, self.T(c["at"]), it["t1"], din=0.3)
-            ch = self.chip_img(c["text"], c.get("style", "accent"), px=31)
-            lx = (cx - R - 40 * S - ch.width) if right else tx
+            ch = self.chip_img(c["text"], c.get("style", "accent"), px=it.get("chip_px", 31))
+            lx = max(self.sx0, cx - R - 40 * S - ch.width) if right else tx
             self.paste(frame, ch, lx + (1 - kui) * 24 * S * (1 if right else -1), ty, ka * a)
             ty += ch.height + 16 * S
 
@@ -550,6 +550,8 @@ class Layouts:
         aw = self.sx1 - self.sx0
         ah = self.sy1 - self.sy0 - (it.get("reserve", 80) * S)
         dk = ease((t - self.T(it["dim_at"])) / 0.6) if it.get("dim_at") else 0.0
+        uk = ease((t - self.T(it["undim_at"])) / 0.7) if it.get("undim_at") else 0.0   # optional: the lights come back
+        dk *= 1 - uk
         m = int(9 * S)
         BlendDraw = self.BlendDraw
         for x_it, (fx, fy, fw, fh) in zip(items, lay):
@@ -572,8 +574,11 @@ class Layouts:
                 ka, _, _ = self.life(t, x_it["t"] + 0.3, it["t1"], din=0.3)
                 self.paste(frame, lab, clamp(x - 8 * S, self.sx0 - 6 * S, self.sx1 - lab.width + 6 * S), y + h - lab.height * 0.55, ka * al)
         if dk > 0 and it.get("dim_chip"):
-            ch = self.chip_img(it["dim_chip"], "accent", px=32)
+            ch = self.chip_img(it["dim_chip"], "accent" if not it.get("undim_at") else "paper", px=32)
             self.paste(frame, ch, self.scx - ch.width / 2, self.sy0 + ah + 18 * S + (1 - ease_out(dk)) * 12 * S, dk)
+        if uk > 0 and it.get("undim_chip"):
+            ch = self.chip_img(it["undim_chip"], "accent", px=32)
+            self.paste(frame, ch, self.scx - ch.width / 2, self.sy0 + ah + 18 * S + (1 - ease_out(uk)) * 12 * S, uk)
 
     # ── redraw ──────────────────────────────────────────────
     def st_redraw(self, frame, t, it):
