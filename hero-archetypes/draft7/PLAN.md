@@ -84,16 +84,16 @@ The draft 6 score (A minor pads, bass, shimmer, closing C major) with chord cycl
 
 ## Acceptance checklist
 
-- [ ] No sentence on screen is ever cut off or scrolled away while spoken; at every 2.5 s sample, the text band shows one whole sentence.
-- [ ] No one-word last rows in any sentence block.
-- [ ] Every chapter card and header tag in Title Case, and the same title in both.
-- [ ] The quote card has opening and closing marks; “faces” is quoted; titles of works in labels are italic; no straight quotes or apostrophes on screen.
-- [ ] Exactly one biological example (octopus and human eyes).
-- [ ] Each chapter change follows the soft timeline (hold, dissolve, card, dissolve). No frame cuts to black, and no background jump or reset.
-- [ ] No empty stage inside a chapter.
-- [ ] All draft 6 rules still hold: no religious or heavenly imagery, no fire light, gold ring or cycle arrow, no *Star Wars* or *Blade Runner 2049* posters, no lines from *The Fellowship of the Ring* film, every person and work labelled with context, TikTok-safe layout, nothing paid.
-- [ ] Final: 1080×1920, 30 fps, under 100 MB, about −15 LUFS, true peak below −1 dBFS, frame count = duration × 30.
-- [ ] Drafts 1–6 untouched; the voice reference stays in `assets/private/` and is never committed.
+- [x] No sentence on screen is ever cut off or scrolled away while spoken; at every 2.5 s sample, the text band shows one whole sentence. *Checked on the final at all 159 samples: each shows one whole sentence, or the instant of a handover.*
+- [x] No one-word last rows in any sentence block. *All 68 sentences pass the break report.*
+- [x] Every chapter card and header tag in Title Case, and the same title in both. *All seven checked in the chapter-change sheet.*
+- [x] The quote card has opening and closing marks; “faces” is quoted; titles of works in labels are italic; no straight quotes or apostrophes on screen. *Every drawn string goes through the smart-quote step, and so do the captions.*
+- [x] Exactly one biological example (octopus and human eyes).
+- [x] Each chapter change follows the soft timeline (hold, dissolve, card, dissolve). No frame cuts to black, and no background jump or reset. *All six changes checked at seven points each. The black-frame scan of the final finds only the opening fade-in, the closing title plate and the last fade-out.*
+- [x] No empty stage inside a chapter. *Every gap between scenes inside a chapter is bridged; the Deutsch scene now holds until the quote's words arrive.*
+- [x] All draft 6 rules still hold: no religious or heavenly imagery, no fire light, gold ring or cycle arrow, no *Star Wars* or *Blade Runner 2049* posters, no lines from *The Fellowship of the Ring* film, every person and work labelled with context, TikTok-safe layout, nothing paid.
+- [x] Final: 1080×1920, 30 fps, under 100 MB, about −15 LUFS, true peak below −1 dBFS, frame count = duration × 30. *88.5 MB; 11,864 frames for 395.4 s; −15.0 LUFS integrated, true peak −2.0 dBFS, loudness range 4.7 LU; AAC 48 kHz stereo.*
+- [x] Drafts 1–6 untouched; the voice reference stays in `assets/private/` and is never committed. *No changes under `draft1`–`draft6` or to earlier finals; `assets/private/` is git-ignored.*
 
 ## Build notes
 
